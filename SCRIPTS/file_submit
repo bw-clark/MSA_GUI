@@ -1,0 +1,19 @@
+#!/bin/bash
+#file_submit version 1
+#usage file_submit listfile 
+for i in `cat $1`
+do
+nohup g16 $i & 
+done
+fi
+
+sleep 10
+
+while [ $(pgrep -c "g16") -gt 1]; do
+    echo 'Gaussian Running'
+    sleep 10
+done
+
+echo 'Current Job Finished'
+
+

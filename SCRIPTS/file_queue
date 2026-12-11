@@ -1,0 +1,13 @@
+#!/bin/bash
+#file_submit version 1
+#usage file_submit listfile 
+for i in *$1*;
+do       
+        echo $i
+	for j in `cat $i`;
+	do
+                nohup g16 $j & 
+	done
+        sleep 400
+
+done

@@ -1,0 +1,12 @@
+#!/bin/bash
+#min_check version 1
+#USAGE min_check basename
+#gives a list of the smallest frequency from *f.log files to show if they are minima
+
+for i in `eval ls *f.log`
+do
+egrep -H -m 1 -o 'Frequencies.{0,20}' $i | sed s/Frequencies// > $i.temp
+done
+tail -n 1 -q *.temp > $1.tempfreqs 
+awk '{if ($3 < 0) print $1}' $1.tempfreqs
+rm *.temp

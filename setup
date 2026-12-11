@@ -1,0 +1,5 @@
+#!/bin/bash
+#usage build correct ui.py script for install
+
+cwd=$(pwd)
+sed -i "s|/home/ionlab/amber24/GUI|$cwd|g" ui.py

@@ -1,0 +1,33 @@
+#!/bin/bash
+# file convert version 2 08/14/24
+#converts initial MSA output files to usable gaussian files
+#usage: file_convert_2  oldfiletype(ie. Cool) newfiletype(ie. a)
+
+echo converting $1 to $2 files 
+if [ "$1" = "Cool" ]; then 
+       for i in  *_Cool.com; 
+          do
+		  grep -100 % $i > $i.temp
+	  done 
+
+for i in  *_Cool.com.temp;
+      do
+	        new_name=$(echo "$i" | sed 's/_Cool\.com\.temp$/a.com/')
+      		cp "$i" "$new_name"
+      done
+declare -i k=0
+for i in *a.com;
+      do
+              filename="$k.chk"
+              perl -pi -e "s/molecule/$filename/g" "$i"
+	      perl -pi -e 's/HF\/6-31G\* SCF=tight Test Pop=MK iop\(6\/33=2\) iop\(6\/42=6\) opt/rhf 3-21g opt/g' "$i"
+              k+=1
+      done
+
+rm *_Cool.com
+rm *.temp 
+else 
+echo not a supported input file
+fi
+
+

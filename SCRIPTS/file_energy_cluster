@@ -1,0 +1,18 @@
+#!/bin/bash
+# file runner version 1 08/26/24
+# runs distance matrixes and deletes excess output files
+# usage just type bash ~/amber24/SCRIPTS/file_sort_angle dir_name file_count algorithm metric PCA iter1 base_name percent_thresh param
+
+mkdir $1 
+cp *d.log $1
+cp $7* $1
+cd $1
+python ~/amber24/GUI/SCRIPTS/comverter.py d.log 
+ls *.com > dfiles
+
+
+python ~/amber24/GUI/SCRIPTS/energy_cluster.py dfiles $2 $3 $4 $5 $6 $7 $8 $9
+mkdir rotated_structs
+mv *__.com rotated_structs
+mkdir avg_structs
+mv *_.com avg_structs

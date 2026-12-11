@@ -1,0 +1,86 @@
+#!/bin/bash
+# file_convert version 1 9/3/2015
+# usage: file_convert basename oldfiletype newfiletype
+#converts oldfiletype com files to newfiletype com file and makes necessary changes to basis sets and methods
+#syntax guide --
+#echo == print 
+#$2 == oldfiletype
+#$1 == basename
+#$3 == newfiletype
+#grep = search for character 
+#do and done == loop syntax
+#sed == substitute s/oldfile/newfile/g can do other stuff as well
+#perl == calling perl paramter
+#p loop of the input file line by line with perl
+#i enables inplace editing of the file 
+#-e provide a perl script directly from the command line
+echo converting $2 files to $3 files 
+if [ "$2" = "a" ]; then #if oldfiletype is a
+	for i in `eval cat $1$2.uniq` #passing cat filenamedir.uniq to command line (generates a list of files??)
+	do
+   		grep -5 % $i > $i.temp #-5 ==> searching lines for the % character, $i is the filename, grep writes to $i.temp
+	done
+for i in `eval ls *.temp` #for file in newly generated temp files
+	do
+		cp $i `echo $i | sed "s/a.com.temp/b.com/g"` #substituting temp a files to be renamed as b files
+	done
+for i in `eval ls *b.com` #for file in bfiles newly made
+	do
+		perl -pi -e 's/rhf 3-21g opt/opt rb3lyp 3-21g geom=check guess=read/g' $i #replaces theory level with desired level
+	done
+rm *.temp #Removes all files with .temp extension
+else #if the file is not an a file
+if [ "$2" = "b" ]; then #if the oldfile is a b file
+for i in `eval  cat $1$2.uniq` 
+        do
+                cp $i `echo $i | sed "s/b.com/c.com/g"` #convert b files to c files
+        done
+for i in `eval ls *c.com`
+        do
+                perl -pi -e 's/3-21g/6-31\+g\*/g' $i #higher theory level here
+        done
+else
+
+if [ "$2" = "c" ]; then #if file is a cfile
+	if [ "$3" = "f" ]; then 
+		 for i in `eval cat $1$2.uniq`                            
+                                do
+                                cp $i `echo $i | sed "s/c.com/f.com/g"`         # copy files and rename as f.com
+                                done
+                 for i in `eval ls *f.com`                             
+                                do
+                                echo $i
+                                perl -pi -e 's/opt/freq/g' $i                  
+                                done
+	else
+	if [ "$3" = "d" ]; then
+		for i in `eval cat $1$2.uniq`                              # generates a list of all c.com files
+                                do
+                                cp $i `echo $i | sed "s/c.com/d.com/g"`         # copy files and rename as d.com
+                                done
+                for i in `eval ls *d.com`                               # generates a list of all d.com files
+                                do
+                                perl -pi -e 's/1\+g\*/11\+\+g\*\*/g' $i         # change basis set
+                                perl -pi -e 's/opt//g' $i                        # single point energy calculation
+                                done
+	else
+	if [ "$3" = "g" ]; then
+		for i in `eval cat $1$2.uniq`                               # generates a list of all c.com files
+                                do
+                                cp $i `echo $i | sed "s/c.com/g.com/g"`         # copy files and rename as g.com
+                                done
+                for i in `eval ls *g.com`                               # generates a list of all g.com files
+                                do
+                                perl -pi -e 's/\*/\*\*/g' $i                    # change basis set
+                                perl -pi -e 's/opt/opt freq/g' $i                # single point energy calculation
+                                done
+	else
+	echo not a suported output file
+	fi
+	fi
+	fi
+else
+echo not a supported input file
+fi
+fi
+fi

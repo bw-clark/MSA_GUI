@@ -1,0 +1,10 @@
+#!/bin/bash
+#file_build_queue version 1
+[ -f "queuefile" ] && rm "queuefile"
+for i in *$1*;
+do      
+        if [ $i != $1 ]; then
+            echo $i
+            echo $i >> queuefile
+        fi
+done

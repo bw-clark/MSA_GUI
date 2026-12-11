@@ -1,0 +1,20 @@
+#!/bin/bash
+#grabs energies for clustered outputs from mdinfo file
+#usage listfile filetype
+
+while read i; do
+    string=$i
+    base="_Cool.mdinfo"
+    shorter_string="${string:0:5}"
+    colon=":"
+    file_name="${shorter_string}${base}"
+    while read j; do      
+        if [[ $j == *"Etot"* ]]; then
+           echo "${file_name}${colon} ${j:14:10}" >> unique.txt
+        fi
+    done < $file_name
+done < $1
+sort -n -k 2 unique.txt > sorted.txt
+
+
+       

@@ -1,0 +1,22 @@
+#!/bin/bash
+# file runner version 1 08/26/24
+# runs distance matrixes and deletes excess output files
+# usage just type bash ~/amber24/SCRIPTS/file_sort_angle file_count cluster_count max_cycle metric directory_name
+
+
+python ~/amber24/GUI/SCRIPTS/optimized_cluster.py K $1 $4 0 $2 $3 $6 $7 $8
+mkdir $5
+mv kmeans.log $5
+
+bash ~/amber24/GUI/SCRIPTS/file_copy job_list $5
+mv mv distribution.png $5
+mv job_list $5
+mv *_.com $5
+
+cd $5
+mkdir avg_structures
+mkdir rotated_structures
+mv *__.com rotated_structures
+mv *_.com avg_structures
+split -50 job_list afiles
+

@@ -1,0 +1,13 @@
+#!/bin/bash
+#usage file_peptide_make peptidename foldername n_term c_term
+
+cd data
+mkdir $2
+cd $2
+
+python ~/amber24/GUI/SCRIPTS/peptidemaker.py $1 $3 $4 $5
+input=$1 
+name="${input}Tleap.in"
+echo $name
+tleap -f $name
+$AMBERHOME/bin/sander -O -i ~/amber24/GUI/INPUTS/Defaults/01_Min.in -o 01_Min.out -x 01_Mintraj.nc -p pap7 -c rst7 -r 01_Min.ncrst \-inf 01_Min.mdinfo

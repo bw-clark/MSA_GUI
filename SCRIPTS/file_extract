@@ -1,0 +1,52 @@
+#!/bin/bash
+# file_extract version 1
+# usage is file_extract basename filetype
+# process output files from G09 calculations
+# generates results files for a, b, and c files
+# generates enthalpy, Gibbs free energy, and entropy files for f files
+if [ "$2" = "f" ]; then											# select f files
+	for i in `eval ls *$2.log`									# generate list of f.log files
+		do
+			grep -H 'Thermal correction to Ent' $i > $1$i.therm.temp			# extract thermal correction to enthalpy
+			grep -H 'Thermal correction to Gibbs' $i > $1$i.gibbstherm.temp			# extract thermal correction to free energy
+			grep -H 'Total      ' $i > $1$i.entropy.temp						# extract entropy
+		done
+        tail -n -1 -q *.therm.temp > $1.therm
+        tail -n -1 -q *.gibbstherm.temp > $1.gibbstherm
+	tail -n -1 -q *.entropy.temp > $1.entropy
+	rm *.temp 
+else
+if [ "$2" = "g" ]; then											# select g file
+		for i in `eval ls *$2.log`                                                              # generate list of *.log
+		do
+			grep -H 'SCF Done' $i  | awk '{print $1,$6}' > $i.scf                           # extract all lines that begin with SCF Done, output filename and E to temporary .scf file
+		done
+		tail -n 1 -q *.scf > $1$2.results                                                       # extract the last line of each .scf file and output to results file
+		rm *.scf
+		sort -k2 -r $1$2.results | uniq -f 1 -w 12 > $1$2.sort                                  # sorts reulsts by E and prints only the uniqe E to basename.sort
+		for i in `eval ls *$2.log`								# generate list of g.log files
+                do
+                        grep -H 'Sum of electronic and thermal Ent' $i > $1$i.enthalpy.temp			# extract enthalpy
+                        grep -H 'Sum of electronic and thermal Free' $i > $1$i.gibbs.temp			# extract free energy
+                        grep -H 'Total      ' $i > $1$i.entropy.temp						# extract entropy	
+                done
+ 	tail -n -1 -q *.enthalpy.temp > $1.therm
+        tail -n -1 -q *.gibbs.temp > $1.gibbstherm
+        tail -n -1 -q *.entropy.temp > $1.entropy
+        rm *.temp
+else
+if [ "$2" = "a" ] || [ "$2" = "b" ] || [ "$2" = "c" ] || [ "$2" = "d" ] || [ "$2" = "g" ]; then		# a, b, c, d, files treated the same
+echo processing $2 files
+for i in `eval ls *$2.log`										# generate list of *.log
+do
+grep -H 'SCF Done' $i | awk '{print $1,$6}' > $i.scf							# extract all lines that begin with SCF Done, output filename and E to temporary .scf file
+done
+tail -n 1 -q *.scf > $1$2.results									# extract the last line of each .scf file and output to results file
+rm *.scf
+sort -k2 -r $1$2.results | uniq -f 1 -w 12 > $1$2.sort							# sorts reulsts by E and prints only the uniqe E to basename.sort 
+awk '{print $1}'  $1$2.sort | sed "s/.log:/.com/g" > $1$2.uniq						# displays unique conformers
+else
+echo not a supported file type
+fi
+fi
+fi
