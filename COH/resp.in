@@ -1,0 +1,19 @@
+capped-resp run #1
+ &cntrl
+ nmol=1,
+ ihfree=1,
+ qwt=0.005,
+ iqopt=2, 
+ /
+    1
+COH
+    0   6
+    8   -1
+    1   -1
+    6   -1
+    1   -1
+    1   -1
+    1   -1
+
+
+

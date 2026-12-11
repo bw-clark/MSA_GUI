@@ -1,0 +1,31 @@
+Remark line goes here
+MASS
+CT 12.010        0.878               same as c3 
+H1 1.008         0.135               same as h1 
+NT 14.010        0.530               same as n3 
+H  1.008         0.161               same as hn 
+
+BOND
+CT-H1  330.60   1.097       same as c3-h1, penalty score=  0.0
+CT-NT  325.90   1.465       same as c3-n3, penalty score=  0.0
+H -NT  392.40   1.019       same as hn-n3, penalty score=  0.0
+
+ANGLE
+CT-NT-H    47.400     109.290   same as c3-n3-hn, penalty score=  0.0
+H1-CT-H1   39.200     108.460   same as h1-c3-h1, penalty score=  0.0
+H1-CT-NT   49.500     109.880   same as h1-c3-n3, penalty score=  0.0
+H -NT-H    41.400     106.400   same as hn-n3-hn, penalty score=  0.0
+
+DIHE
+H1-CT-NT-H    6    1.800         0.000           3.000      same as X -c3-n3-X , penalty score=  0.0
+
+IMPROPER
+
+NONBON
+  CT          1.9080  0.1094             same as c3 
+  H1          1.3870  0.0157             same as h1 
+  NT          1.8240  0.1700             same as n3 
+  H           0.6000  0.0157             same as hn 
+
+
+

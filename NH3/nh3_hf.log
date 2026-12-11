@@ -1,0 +1,1637 @@
+ Entering Gaussian System, Link 0=g16
+ Input=nh3_hf.gjf
+ Output=nh3_hf.log
+ Initial command:
+ /usr/local/gaussian/g16/l1.exe "/home/ionlab/amber24/NH3/Gau-2532727.inp" -scrdir="/home/ionlab/amber24/NH3/"
+ Entering Link 1 = /usr/local/gaussian/g16/l1.exe PID=   2532728.
+  
+ Copyright (c) 1988-2017, Gaussian, Inc.  All Rights Reserved.
+  
+ This is part of the Gaussian(R) 16 program.  It is based on
+ the Gaussian(R) 09 system (copyright 2009, Gaussian, Inc.),
+ the Gaussian(R) 03 system (copyright 2003, Gaussian, Inc.),
+ the Gaussian(R) 98 system (copyright 1998, Gaussian, Inc.),
+ the Gaussian(R) 94 system (copyright 1995, Gaussian, Inc.),
+ the Gaussian 92(TM) system (copyright 1992, Gaussian, Inc.),
+ the Gaussian 90(TM) system (copyright 1990, Gaussian, Inc.),
+ the Gaussian 88(TM) system (copyright 1988, Gaussian, Inc.),
+ the Gaussian 86(TM) system (copyright 1986, Carnegie Mellon
+ University), and the Gaussian 82(TM) system (copyright 1983,
+ Carnegie Mellon University). Gaussian is a federally registered
+ trademark of Gaussian, Inc.
+  
+ This software contains proprietary and confidential information,
+ including trade secrets, belonging to Gaussian, Inc.
+  
+ This software is provided under written license and may be
+ used, copied, transmitted, or stored only in accord with that
+ written license.
+  
+ The following legend is applicable only to US Government
+ contracts under FAR:
+  
+                    RESTRICTED RIGHTS LEGEND
+  
+ Use, reproduction and disclosure by the US Government is
+ subject to restrictions as set forth in subparagraphs (a)
+ and (c) of the Commercial Computer Software - Restricted
+ Rights clause in FAR 52.227-19.
+  
+ Gaussian, Inc.
+ 340 Quinnipiac St., Bldg. 40, Wallingford CT 06492
+  
+  
+ ---------------------------------------------------------------
+ Warning -- This program may not be used in any manner that
+ competes with the business of Gaussian, Inc. or will provide
+ assistance to any competitor of Gaussian, Inc.  The licensee
+ of this program is prohibited from giving any competitor of
+ Gaussian, Inc. access to this program.  By using this program,
+ the user acknowledges that Gaussian, Inc. is engaged in the
+ business of creating and licensing software in the field of
+ computational chemistry and represents and warrants to the
+ licensee that it is not a competitor of Gaussian, Inc. and that
+ it will not use this program in any manner prohibited above.
+ ---------------------------------------------------------------
+  
+
+ Cite this work as:
+ Gaussian 16, Revision B.01,
+ M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria, 
+ M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone, 
+ G. A. Petersson, H. Nakatsuji, X. Li, M. Caricato, A. V. Marenich, 
+ J. Bloino, B. G. Janesko, R. Gomperts, B. Mennucci, H. P. Hratchian, 
+ J. V. Ortiz, A. F. Izmaylov, J. L. Sonnenberg, D. Williams-Young, 
+ F. Ding, F. Lipparini, F. Egidi, J. Goings, B. Peng, A. Petrone, 
+ T. Henderson, D. Ranasinghe, V. G. Zakrzewski, J. Gao, N. Rega, 
+ G. Zheng, W. Liang, M. Hada, M. Ehara, K. Toyota, R. Fukuda, 
+ J. Hasegawa, M. Ishida, T. Nakajima, Y. Honda, O. Kitao, H. Nakai, 
+ T. Vreven, K. Throssell, J. A. Montgomery, Jr., J. E. Peralta, 
+ F. Ogliaro, M. J. Bearpark, J. J. Heyd, E. N. Brothers, K. N. Kudin, 
+ V. N. Staroverov, T. A. Keith, R. Kobayashi, J. Normand, 
+ K. Raghavachari, A. P. Rendell, J. C. Burant, S. S. Iyengar, 
+ J. Tomasi, M. Cossi, J. M. Millam, M. Klene, C. Adamo, R. Cammi, 
+ J. W. Ochterski, R. L. Martin, K. Morokuma, O. Farkas, 
+ J. B. Foresman, and D. J. Fox, Gaussian, Inc., Wallingford CT, 2016.
+ 
+ ******************************************
+ Gaussian 16:  ES64L-G16RevB.01 20-Dec-2017
+                28-Oct-2024 
+ ******************************************
+ %nprocshared=16
+ Will use up to   16 processors via shared memory.
+ %mem=512MB
+ -----------------------------------------
+ #P HF/6-31G* SCF=Tight Pop=MK IOp(6/33=2)
+ -----------------------------------------
+ 1/38=1,172=1/1;
+ 2/12=2,17=6,18=5,40=1/2;
+ 3/5=1,6=6,7=1,11=9,25=1,30=1/1,2,3;
+ 4//1;
+ 5/5=2,32=2,38=5/2;
+ 6/7=2,8=2,9=2,10=2,15=8,20=1,28=1,33=2/1,2;
+ 99/5=1,9=1/99;
+ Leave Link    1 at Mon Oct 28 10:43:32 2024, MaxMem=    67108864 cpu:               1.0 elap:               0.1
+ (Enter /usr/local/gaussian/g16/l101.exe)
+ -----------
+ CH3NH2 CALC
+ -----------
+ Symbolic Z-matrix:
+ Charge =  0 Multiplicity = 1
+ C                    -0.70602  -0.00001   0.01761 
+ H                    -1.116     0.88206  -0.48662 
+ H                    -1.08576  -0.00061   1.05481 
+ H                    -1.11616  -0.88138  -0.4877 
+ N                     0.75258  -0.00001  -0.12632 
+ H                     1.14299   0.81215   0.34905 
+ H                     1.14303  -0.81215   0.34904 
+ 
+ ITRead=  0  0  0  0  0  0  0
+ MicOpt= -1 -1 -1 -1 -1 -1 -1
+ NAtoms=      7 NQM=        7 NQMF=       0 NMMI=      0 NMMIF=      0
+                NMic=       0 NMicF=      0.
+                    Isotopes and Nuclear Properties:
+ (Nuclear quadrupole moments (NQMom) in fm**2, nuclear magnetic moments (NMagM)
+  in nuclear magnetons)
+
+  Atom         1           2           3           4           5           6           7
+ IAtWgt=          12           1           1           1          14           1           1
+ AtmWgt=  12.0000000   1.0078250   1.0078250   1.0078250  14.0030740   1.0078250   1.0078250
+ NucSpn=           0           1           1           1           2           1           1
+ AtZEff=  -0.0000000  -0.0000000  -0.0000000  -0.0000000  -0.0000000  -0.0000000  -0.0000000
+ NQMom=    0.0000000   0.0000000   0.0000000   0.0000000   2.0440000   0.0000000   0.0000000
+ NMagM=    0.0000000   2.7928460   2.7928460   2.7928460   0.4037610   2.7928460   2.7928460
+ AtZNuc=   6.0000000   1.0000000   1.0000000   1.0000000   7.0000000   1.0000000   1.0000000
+ Leave Link  101 at Mon Oct 28 10:43:32 2024, MaxMem=    67108864 cpu:               1.7 elap:               0.2
+ (Enter /usr/local/gaussian/g16/l202.exe)
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          6           0       -0.706023   -0.000005    0.017612
+      2          1           0       -1.116002    0.882060   -0.486616
+      3          1           0       -1.085764   -0.000605    1.054808
+      4          1           0       -1.116161   -0.881380   -0.487703
+      5          7           0        0.752578   -0.000006   -0.126322
+      6          1           0        1.142993    0.812153    0.349051
+      7          1           0        1.143030   -0.812151    0.349044
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  C    0.000000
+     2  H    1.095613   0.000000
+     3  H    1.104527   1.776513   0.000000
+     4  H    1.095618   1.763440   1.776522   0.000000
+     5  N    1.465685   2.097485   2.185079   2.097523   0.000000
+     6  H    2.046537   2.409623   2.475081   2.944824   1.018826
+     7  H    2.046564   2.944810   2.474719   2.410162   1.018825
+                    6          7
+     6  H    0.000000
+     7  H    1.624304   0.000000
+ Stoichiometry    CH5N
+ Framework group  C1[X(CH5N)]
+ Deg. of freedom    15
+ Full point group                 C1      NOp   1
+ Largest Abelian subgroup         C1      NOp   1
+ Largest concise Abelian subgroup C1      NOp   1
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          6           0       -0.706023   -0.000005    0.017612
+      2          1           0       -1.116002    0.882060   -0.486616
+      3          1           0       -1.085764   -0.000605    1.054808
+      4          1           0       -1.116161   -0.881380   -0.487703
+      5          7           0        0.752578   -0.000006   -0.126322
+      6          1           0        1.142993    0.812153    0.349051
+      7          1           0        1.143030   -0.812151    0.349044
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):         102.6758491          22.6992349          21.8446634
+ Leave Link  202 at Mon Oct 28 10:43:32 2024, MaxMem=    67108864 cpu:               0.1 elap:               0.0
+ (Enter /usr/local/gaussian/g16/l301.exe)
+ Standard basis: 6-31G(d) (6D, 7F)
+ Ernie: Thresh=  0.10000D-02 Tol=  0.10000D-05 Strict=F.
+ There are    40 symmetry adapted cartesian basis functions of A   symmetry.
+ There are    40 symmetry adapted basis functions of A   symmetry.
+    40 basis functions,    76 primitive gaussians,    40 cartesian basis functions
+     9 alpha electrons        9 beta electrons
+       nuclear repulsion energy        41.8839341615 Hartrees.
+ IExCor=    0 DFT=F Ex=HF Corr=None ExCW=0 ScaHFX=  1.000000
+ ScaDFX=  1.000000  1.000000  1.000000  1.000000 ScalE2=  1.000000  1.000000
+ IRadAn=      5 IRanWt=     -1 IRanGd=            0 ICorTp=0 IEmpDi=  4
+ NAtoms=    7 NActive=    7 NUniq=    7 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    131072 words long.
+ Raffenetti 1 integral format.
+ Two-electron integral symmetry is turned on.
+ Leave Link  301 at Mon Oct 28 10:43:32 2024, MaxMem=    67108864 cpu:               1.2 elap:               0.1
+ (Enter /usr/local/gaussian/g16/l302.exe)
+ NPDir=0 NMtPBC=     1 NCelOv=     1 NCel=       1 NClECP=     1 NCelD=      1
+         NCelK=      1 NCelE2=     1 NClLst=     1 CellRange=     0.0.
+ One-electron integrals computed using PRISM.
+ One-electron integral symmetry used in STVInt
+ NBasis=    40 RedAO= T EigKep=  9.31D-03  NBF=    40
+ NBsUse=    40 1.00D-06 EigRej= -1.00D+00 NBFU=    40
+ Leave Link  302 at Mon Oct 28 10:43:32 2024, MaxMem=    67108864 cpu:               3.4 elap:               0.3
+ (Enter /usr/local/gaussian/g16/l303.exe)
+ DipDrv:  MaxL=1.
+ Leave Link  303 at Mon Oct 28 10:43:32 2024, MaxMem=    67108864 cpu:               1.1 elap:               0.1
+ (Enter /usr/local/gaussian/g16/l401.exe)
+ ExpMin= 1.61D-01 ExpMax= 4.17D+03 ExpMxC= 6.27D+02 IAcc=3 IRadAn=         5 AccDes= 0.00D+00
+ Harris functional with IExCor=  205 and IRadAn=       5 diagonalized for initial guess.
+ HarFok:  IExCor=  205 AccDes= 0.00D+00 IRadAn=         5 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=       500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Petite list used in FoFCou.
+ Harris En= -95.4281215593434    
+ JPrj=0 DoOrth=F DoCkMO=F.
+ Leave Link  401 at Mon Oct 28 10:43:33 2024, MaxMem=    67108864 cpu:               3.7 elap:               0.3
+ (Enter /usr/local/gaussian/g16/l502.exe)
+ Keep R1 ints in memory in canonical form, NReq=3647647.
+ FoFCou: FMM=F IPFlag=           0 FMFlag=           0 FMFlg1=           0
+         NFxFlg=           0 DoJE=F BraDBF=F KetDBF=F FulRan=T
+         wScrn=  0.000000 ICntrl=       600 IOpCl=  0 I1Cent=           0 NGrid=           0
+         NMat0=    1 NMatS0=    820 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Symmetry not used in FoFCou.
+ Two-electron integral symmetry not used.
+ Closed shell SCF:
+ Using DIIS extrapolation, IDIIS=  1040.
+ NGot=    67108864 LenX=    66767733 LenY=    66765692
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+
+ Cycle   1  Pass 1  IDiag  1:
+ E= -95.0698470914969    
+ DIIS: error= 5.57D-02 at cycle   1 NSaved=   1.
+ NSaved= 1 IEnMin= 1 EnMin= -95.0698470914969     IErMin= 1 ErrMin= 5.57D-02
+ ErrMax= 5.57D-02  0.00D+00 EMaxC= 1.00D-01 BMatC= 1.88D-01 BMatP= 1.88D-01
+ IDIUse=3 WtCom= 4.43D-01 WtEn= 5.57D-01
+ Coeff-Com:  0.100D+01
+ Coeff-En:   0.100D+01
+ Coeff:      0.100D+01
+ Gap=     0.551 Goal=   None    Shift=    0.000
+ GapD=    0.551 DampG=2.000 DampE=0.500 DampFc=1.0000 IDamp=-1.
+ RMSDP=1.02D-02 MaxDP=1.15D-01              OVMax= 1.19D-01
+
+ Cycle   2  Pass 1  IDiag  1:
+ E= -95.1812252707847     Delta-E=       -0.111378179288 Rises=F Damp=F
+ DIIS: error= 2.64D-02 at cycle   2 NSaved=   2.
+ NSaved= 2 IEnMin= 2 EnMin= -95.1812252707847     IErMin= 2 ErrMin= 2.64D-02
+ ErrMax= 2.64D-02  0.00D+00 EMaxC= 1.00D-01 BMatC= 3.32D-02 BMatP= 1.88D-01
+ IDIUse=3 WtCom= 7.36D-01 WtEn= 2.64D-01
+ Coeff-Com:  0.252D+00 0.748D+00
+ Coeff-En:   0.000D+00 0.100D+01
+ Coeff:      0.185D+00 0.815D+00
+ Gap=     0.635 Goal=   None    Shift=    0.000
+ RMSDP=4.04D-03 MaxDP=4.80D-02 DE=-1.11D-01 OVMax= 4.65D-02
+
+ Cycle   3  Pass 1  IDiag  1:
+ E= -95.2072101087349     Delta-E=       -0.025984837950 Rises=F Damp=F
+ DIIS: error= 6.31D-03 at cycle   3 NSaved=   3.
+ NSaved= 3 IEnMin= 3 EnMin= -95.2072101087349     IErMin= 3 ErrMin= 6.31D-03
+ ErrMax= 6.31D-03  0.00D+00 EMaxC= 1.00D-01 BMatC= 1.78D-03 BMatP= 3.32D-02
+ IDIUse=3 WtCom= 9.37D-01 WtEn= 6.31D-02
+ Coeff-Com: -0.211D-01 0.154D+00 0.867D+00
+ Coeff-En:   0.000D+00 0.000D+00 0.100D+01
+ Coeff:     -0.197D-01 0.145D+00 0.875D+00
+ Gap=     0.611 Goal=   None    Shift=    0.000
+ RMSDP=7.79D-04 MaxDP=1.11D-02 DE=-2.60D-02 OVMax= 1.13D-02
+
+ Cycle   4  Pass 1  IDiag  1:
+ E= -95.2088002040682     Delta-E=       -0.001590095333 Rises=F Damp=F
+ DIIS: error= 8.80D-04 at cycle   4 NSaved=   4.
+ NSaved= 4 IEnMin= 4 EnMin= -95.2088002040682     IErMin= 4 ErrMin= 8.80D-04
+ ErrMax= 8.80D-04  0.00D+00 EMaxC= 1.00D-01 BMatC= 3.61D-05 BMatP= 1.78D-03
+ IDIUse=3 WtCom= 9.91D-01 WtEn= 8.80D-03
+ Coeff-Com: -0.610D-02 0.101D-01 0.154D+00 0.842D+00
+ Coeff-En:   0.000D+00 0.000D+00 0.000D+00 0.100D+01
+ Coeff:     -0.605D-02 0.997D-02 0.153D+00 0.843D+00
+ Gap=     0.613 Goal=   None    Shift=    0.000
+ RMSDP=1.51D-04 MaxDP=1.44D-03 DE=-1.59D-03 OVMax= 1.95D-03
+
+ Cycle   5  Pass 1  IDiag  1:
+ E= -95.2088368229883     Delta-E=       -0.000036618920 Rises=F Damp=F
+ DIIS: error= 2.50D-04 at cycle   5 NSaved=   5.
+ NSaved= 5 IEnMin= 5 EnMin= -95.2088368229883     IErMin= 5 ErrMin= 2.50D-04
+ ErrMax= 2.50D-04  0.00D+00 EMaxC= 1.00D-01 BMatC= 2.72D-06 BMatP= 3.61D-05
+ IDIUse=3 WtCom= 9.97D-01 WtEn= 2.50D-03
+ Coeff-Com:  0.183D-02-0.159D-01-0.788D-01 0.365D-01 0.106D+01
+ Coeff-En:   0.000D+00 0.000D+00 0.000D+00 0.000D+00 0.100D+01
+ Coeff:      0.183D-02-0.158D-01-0.786D-01 0.364D-01 0.106D+01
+ Gap=     0.613 Goal=   None    Shift=    0.000
+ RMSDP=6.39D-05 MaxDP=4.69D-04 DE=-3.66D-05 OVMax= 6.37D-04
+
+ Cycle   6  Pass 1  IDiag  1:
+ E= -95.2088409488048     Delta-E=       -0.000004125817 Rises=F Damp=F
+ DIIS: error= 3.99D-05 at cycle   6 NSaved=   6.
+ NSaved= 6 IEnMin= 6 EnMin= -95.2088409488048     IErMin= 6 ErrMin= 3.99D-05
+ ErrMax= 3.99D-05  0.00D+00 EMaxC= 1.00D-01 BMatC= 5.63D-08 BMatP= 2.72D-06
+ IDIUse=1 WtCom= 1.00D+00 WtEn= 0.00D+00
+ Coeff-Com:  0.206D-03-0.286D-03-0.412D-02-0.383D-01-0.398D-01 0.108D+01
+ Coeff:      0.206D-03-0.286D-03-0.412D-02-0.383D-01-0.398D-01 0.108D+01
+ Gap=     0.614 Goal=   None    Shift=    0.000
+ RMSDP=1.70D-05 MaxDP=1.63D-04 DE=-4.13D-06 OVMax= 1.91D-04
+
+ Cycle   7  Pass 1  IDiag  1:
+ E= -95.2088410891047     Delta-E=       -0.000000140300 Rises=F Damp=F
+ DIIS: error= 8.80D-06 at cycle   7 NSaved=   7.
+ NSaved= 7 IEnMin= 7 EnMin= -95.2088410891047     IErMin= 7 ErrMin= 8.80D-06
+ ErrMax= 8.80D-06  0.00D+00 EMaxC= 1.00D-01 BMatC= 2.37D-09 BMatP= 5.63D-08
+ IDIUse=1 WtCom= 1.00D+00 WtEn= 0.00D+00
+ Coeff-Com: -0.116D-03 0.592D-03 0.393D-02 0.799D-02-0.204D-01-0.309D+00
+ Coeff-Com:  0.132D+01
+ Coeff:     -0.116D-03 0.592D-03 0.393D-02 0.799D-02-0.204D-01-0.309D+00
+ Coeff:      0.132D+01
+ Gap=     0.614 Goal=   None    Shift=    0.000
+ RMSDP=5.27D-06 MaxDP=5.97D-05 DE=-1.40D-07 OVMax= 7.17D-05
+
+ Cycle   8  Pass 1  IDiag  1:
+ E= -95.2088410972225     Delta-E=       -0.000000008118 Rises=F Damp=F
+ DIIS: error= 2.51D-06 at cycle   8 NSaved=   8.
+ NSaved= 8 IEnMin= 8 EnMin= -95.2088410972225     IErMin= 8 ErrMin= 2.51D-06
+ ErrMax= 2.51D-06  0.00D+00 EMaxC= 1.00D-01 BMatC= 1.23D-10 BMatP= 2.37D-09
+ IDIUse=1 WtCom= 1.00D+00 WtEn= 0.00D+00
+ Coeff-Com:  0.378D-04-0.218D-03-0.141D-02-0.265D-02 0.888D-02 0.111D+00
+ Coeff-Com: -0.599D+00 0.148D+01
+ Coeff:      0.378D-04-0.218D-03-0.141D-02-0.265D-02 0.888D-02 0.111D+00
+ Coeff:     -0.599D+00 0.148D+01
+ Gap=     0.614 Goal=   None    Shift=    0.000
+ RMSDP=1.36D-06 MaxDP=1.35D-05 DE=-8.12D-09 OVMax= 2.10D-05
+
+ Cycle   9  Pass 1  IDiag  1:
+ E= -95.2088410977430     Delta-E=       -0.000000000521 Rises=F Damp=F
+ DIIS: error= 3.84D-07 at cycle   9 NSaved=   9.
+ NSaved= 9 IEnMin= 9 EnMin= -95.2088410977430     IErMin= 9 ErrMin= 3.84D-07
+ ErrMax= 3.84D-07  0.00D+00 EMaxC= 1.00D-01 BMatC= 4.94D-12 BMatP= 1.23D-10
+ IDIUse=1 WtCom= 1.00D+00 WtEn= 0.00D+00
+ Coeff-Com: -0.119D-05 0.105D-04 0.635D-04-0.392D-04-0.800D-03-0.174D-02
+ Coeff-Com:  0.337D-01-0.259D+00 0.123D+01
+ Coeff:     -0.119D-05 0.105D-04 0.635D-04-0.392D-04-0.800D-03-0.174D-02
+ Coeff:      0.337D-01-0.259D+00 0.123D+01
+ Gap=     0.614 Goal=   None    Shift=    0.000
+ RMSDP=2.31D-07 MaxDP=2.32D-06 DE=-5.21D-10 OVMax= 3.79D-06
+
+ Cycle  10  Pass 1  IDiag  1:
+ E= -95.2088410977611     Delta-E=       -0.000000000018 Rises=F Damp=F
+ DIIS: error= 8.56D-08 at cycle  10 NSaved=  10.
+ NSaved=10 IEnMin=10 EnMin= -95.2088410977611     IErMin=10 ErrMin= 8.56D-08
+ ErrMax= 8.56D-08  0.00D+00 EMaxC= 1.00D-01 BMatC= 2.54D-13 BMatP= 4.94D-12
+ IDIUse=1 WtCom= 1.00D+00 WtEn= 0.00D+00
+ Coeff-Com: -0.195D-05 0.106D-04 0.707D-04 0.164D-03-0.395D-03-0.588D-02
+ Coeff-Com:  0.286D-01-0.330D-01-0.252D+00 0.126D+01
+ Coeff:     -0.195D-05 0.106D-04 0.707D-04 0.164D-03-0.395D-03-0.588D-02
+ Coeff:      0.286D-01-0.330D-01-0.252D+00 0.126D+01
+ Gap=     0.614 Goal=   None    Shift=    0.000
+ RMSDP=4.26D-08 MaxDP=4.51D-07 DE=-1.80D-11 OVMax= 6.21D-07
+
+ Cycle  11  Pass 1  IDiag  1:
+ E= -95.2088410977618     Delta-E=       -0.000000000001 Rises=F Damp=F
+ DIIS: error= 1.15D-08 at cycle  11 NSaved=  11.
+ NSaved=11 IEnMin=11 EnMin= -95.2088410977618     IErMin=11 ErrMin= 1.15D-08
+ ErrMax= 1.15D-08  0.00D+00 EMaxC= 1.00D-01 BMatC= 6.59D-15 BMatP= 2.54D-13
+ IDIUse=1 WtCom= 1.00D+00 WtEn= 0.00D+00
+ Coeff-Com:  0.413D-06-0.252D-05-0.159D-04-0.257D-04 0.981D-04 0.116D-02
+ Coeff-Com: -0.674D-02 0.160D-01-0.294D-02-0.222D+00 0.121D+01
+ Coeff:      0.413D-06-0.252D-05-0.159D-04-0.257D-04 0.981D-04 0.116D-02
+ Coeff:     -0.674D-02 0.160D-01-0.294D-02-0.222D+00 0.121D+01
+ Gap=     0.614 Goal=   None    Shift=    0.000
+ RMSDP=6.69D-09 MaxDP=6.62D-08 DE=-7.96D-13 OVMax= 9.14D-08
+
+ SCF Done:  E(RHF) =  -95.2088410978     A.U. after   11 cycles
+            NFock= 11  Conv=0.67D-08     -V/T= 2.0025
+ KE= 9.497448671437D+01 PE=-3.060568464104D+02 EE= 7.398958443673D+01
+ Leave Link  502 at Mon Oct 28 10:43:33 2024, MaxMem=    67108864 cpu:               4.9 elap:               0.5
+ (Enter /usr/local/gaussian/g16/l601.exe)
+ Copying SCF densities to generalized density rwf, IOpCl= 0 IROHF=0.
+ SCF density gives NOpUse=  1 NOpAll=  1.
+
+ **********************************************************************
+
+            Population analysis using the SCF Density.
+
+ **********************************************************************
+
+ Orbital symmetries:
+ BldTbl:  Degeneracy threshold= 1.00D-02
+       Occupied  (A) (A) (A) (A) (A) (A) (A) (A) (A)
+       Virtual   (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)
+                 (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)
+                 (A) (A) (A) (A) (A) (A) (A)
+ The electronic state is 1-A.
+ Alpha  occ. eigenvalues --  -15.54203 -11.24332  -1.16501  -0.89188  -0.65661
+ Alpha  occ. eigenvalues --   -0.59999  -0.55125  -0.51355  -0.38795
+ Alpha virt. eigenvalues --    0.22560   0.28413   0.30518   0.32816   0.33361
+ Alpha virt. eigenvalues --    0.41634   0.76780   0.77590   0.79401   0.96996
+ Alpha virt. eigenvalues --    0.99611   1.05453   1.13004   1.18557   1.20292
+ Alpha virt. eigenvalues --    1.21958   1.24223   1.28311   1.63241   1.80284
+ Alpha virt. eigenvalues --    1.83278   2.18577   2.35527   2.38015   2.49395
+ Alpha virt. eigenvalues --    2.65077   2.69912   2.79441   3.01122   4.17893
+ Alpha virt. eigenvalues --    4.66694
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  C    4.913228   0.398972   0.392004   0.398973   0.266705  -0.036382
+     2  H    0.398972   0.538783  -0.038220  -0.026061  -0.040463  -0.003376
+     3  H    0.392004  -0.038220   0.604370  -0.038235  -0.046858  -0.002812
+     4  H    0.398973  -0.026061  -0.038235   0.538788  -0.040478   0.004766
+     5  N    0.266705  -0.040463  -0.046858  -0.040478   7.027856   0.329256
+     6  H   -0.036382  -0.003376  -0.002812   0.004766   0.329256   0.408312
+     7  H   -0.036381   0.004766  -0.002820  -0.003364   0.329256  -0.029070
+               7
+     1  C   -0.036381
+     2  H    0.004766
+     3  H   -0.002820
+     4  H   -0.003364
+     5  N    0.329256
+     6  H   -0.029070
+     7  H    0.408304
+ Mulliken charges:
+               1
+     1  C   -0.297120
+     2  H    0.165599
+     3  H    0.132571
+     4  H    0.165610
+     5  N   -0.825274
+     6  H    0.329306
+     7  H    0.329308
+ Sum of Mulliken charges =   0.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  C    0.166660
+     5  N   -0.166660
+ DipInt: DoE/N= T F RetVal/Mat= T F Init=T NMatP=  1 IDeriv=0 Min/MaxMlt=  0  4
+ Entering OneElI...
+ OneElI was handed    67103686 working-precision words.
+ Multipole integrals L=0 to 4 MinM= 0 MaxM= 0.
+ Requested accuracy = 0.1000D-12
+ ShPair: Thresh= 1.00D-13 NBox=     0 BxSize= 0.00D+00 RnKept= 5.56D+00
+         NSMCal=                  171 NSMKep=                 171
+ PrmmSu-InSpLW:  IPartL=    0 NPrtUS=    1 NPrtUL=    1 DoSpLW=F IThBeg=    0 IThEnd=    0 NThAct=    1.
+ PrSmSu:  IncTry=   512 NBBP=            171 NTPThr=   100 NPartT=    1 Incr=           1 LDynOK=F GPUOK=F.
+ PrsmSu:  NPrtUS=   1 ThrOK=F IAlg=2 LenDen=           0 ISkipM=0 DoSpLW=F IThBeg=    0 IThEnd=    0.
+ Prism:   IPart=     0 DynPar=F LinDyn=F Incr=           1.
+ PRISM was handed    67084377 working-precision words and   171 shell-pairs
+ IPart=  0 NShTot=         171 NBatch=          26 AvBLen=         6.6
+ PrsmSu-ThDecC:  IPartSL=    0    0 NPrtUSL=    1    1 IThBeg=    0 IThEnd=    0 CPU=   -1 GPU=   -1 NThAct=    1.
+ PrSmSu:  NxtVal=              2.
+ Electronic moments (au):
+        -18.00000000         -0.12262439          0.00003642          0.61707993
+        -57.56028983        -19.61971195        -18.31672967         -0.00011763
+          1.65790098          0.00007473          5.24308718         -0.00914308
+         -4.43281445          4.43274399          0.00188723         -0.00262385
+          8.76585244          0.00866012          2.66879755          0.00027109
+       -345.62468284        -86.93608694        -80.83765003         -0.00372530
+          2.67554880          0.01760326          0.00040860         16.47518650
+          0.00197853        -84.30836058        -74.36907932        -27.09209120
+         -0.00143750        -12.22241096         -0.01826374
+ Electronic spatial extent (au):  <R**2>=             95.4967
+ DipInt: DoE/N= F T RetVal/Mat= T F Init=T NMatP=  1 IDeriv=0 Min/MaxMlt=  0  4
+ Nuclear    moments (au):
+         18.00000000          0.00000000          0.00000000          0.00000000
+         47.27567121         10.26339264          6.94393344         -0.00000000
+          0.00000210          0.00000058         -1.36134982          0.01071309
+          6.83838130         -1.53532796         -0.00194099          3.33195788
+         -9.28925316         -0.00973504         -2.00430447         -0.00050068
+        148.47776323         26.51139241         17.62446206          0.00294392
+          8.06941137         -0.02137492         -0.00028190        -11.85482549
+         -0.00133019         46.67763238         29.14495288          6.75535853
+          0.00214633         17.49260315          0.02075195
+ Total      moments (au):
+         -0.00000000         -0.12262439          0.00003642          0.61707993
+        -10.28461862         -9.35631931        -11.37279623         -0.00011763
+          1.65790308          0.00007531          3.88173737          0.00157002
+          2.40556685          2.89741603         -0.00005375          3.32933403
+         -0.52340072         -0.00107492          0.66449308         -0.00022959
+       -197.14691960        -60.42469453        -63.21318798         -0.00078138
+         10.74496017         -0.00377166          0.00012670          4.62036100
+          0.00064834        -37.63072820        -45.22412644        -20.33673267
+          0.00070884          5.27019218          0.00248821
+ Traceless Quadrup. (au):
+          0.05329277          0.98159208         -1.03488484         -0.00011763
+          1.65790308          0.00007531
+ Charge=             -0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=             -0.3117    Y=              0.0001    Z=              1.5685  Tot=              1.5991
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -13.8332   YY=            -12.5846   ZZ=            -15.2968
+   XY=             -0.0002   XZ=              2.2299   YZ=              0.0001
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              0.0717   YY=              1.3203   ZZ=             -1.3920
+   XY=             -0.0002   XZ=              2.2299   YZ=              0.0001
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=              2.7629  YYY=              0.0011  ZZZ=              1.7122  XYY=              2.0623
+  XXY=             -0.0000  XXZ=              2.3697  XZZ=             -0.3725  YZZ=             -0.0008
+  YYZ=              0.4730  XYZ=             -0.0002
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=            -74.2550 YYYY=            -22.7588 ZZZZ=            -23.8091 XXXY=             -0.0003
+ XXXZ=              4.0471 YYYX=             -0.0014 YYYZ=              0.0000 ZZZX=              1.7402
+ ZZZY=              0.0002 XXYY=            -14.1735 XXZZ=            -17.0336 YYZZ=             -7.6598
+ XXYZ=              0.0003 YYXZ=              1.9850 ZZXY=              0.0009
+ N-N= 4.188393416149D+01 E-N=-3.060568463362D+02  KE= 9.497448671437D+01
+ Entering OneElI...
+ OneElI was handed    67104284 working-precision words.
+ Calculate electrostatic properties
+    NBasis =    40  MinDer = 0  MaxDer = 0
+    NGrid  =     7  NMatD  =   1
+ Requested accuracy = 0.1000D-12
+ ShPair: Thresh= 1.00D-13 NBox=     0 BxSize= 0.00D+00 RnKept= 5.56D+00
+         NSMCal=                  171 NSMKep=                 171
+ PrmmSu-InSpLW:  IPartL=    0 NPrtUS=   16 NPrtUL=    1 DoSpLW=F IThBeg=    0 IThEnd=   15 NThAct=   16.
+ PrSmSu:  IncTry=   512 NBBP=           1197 NTPThr=   100 NPartT=   16 Incr=           1 LDynOK=F GPUOK=F.
+ PrsmSu:  NPrtUS=  16 ThrOK=T IAlg=2 LenDen=           0 ISkipM=0 DoSpLW=F IThBeg=    0 IThEnd=   15.
+ Prism:   IPart=     0 DynPar=F LinDyn=F Incr=           1.
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ PRISM was handed     4185906 working-precision words and   171 shell-pairs
+ IPart= 11 NShTot=          28 NBatch=           4 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=   11    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   16.
+ IPart=  0 NShTot=         203 NBatch=          29 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    0    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   15.
+ IPart=  1 NShTot=         189 NBatch=          27 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    1    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   14.
+ IPart=  3 NShTot=         119 NBatch=          17 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    3    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   13.
+ IPart=  2 NShTot=         140 NBatch=          20 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    2    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   12.
+ IPart= 15 NShTot=          21 NBatch=           3 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=   15    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   11.
+ IPart=  8 NShTot=          56 NBatch=           8 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    8    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   10.
+ IPart= 12 NShTot=          28 NBatch=           4 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=   12    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    9.
+ IPart=  6 NShTot=          70 NBatch=          10 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    6    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    8.
+ IPart= 14 NShTot=          28 NBatch=           4 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=   14    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    7.
+ IPart= 13 NShTot=          28 NBatch=           4 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=   13    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    6.
+ IPart=  5 NShTot=          70 NBatch=          10 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    5    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    5.
+ IPart=  4 NShTot=          84 NBatch=          12 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    4    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    4.
+ IPart=  9 NShTot=          49 NBatch=           7 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    9    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    3.
+ IPart= 10 NShTot=          28 NBatch=           4 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=   10    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    2.
+ IPart=  7 NShTot=          56 NBatch=           8 AvBLen=         7.0
+ PrsmSu-ThDecC:  IPartSL=    7    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    1.
+ PrSmSu:  NxtVal=             17.
+ --------------------------------------------------------
+       Center         ----      EFG at Nuclei      ----
+                      3XX-RR        3YY-RR        3ZZ-RR
+ --------------------------------------------------------
+     1   Atom       -0.176539      0.105165      0.071375
+     2   Atom        0.076791     -0.137545      0.060754
+     3   Atom        0.085226      0.146788     -0.232014
+     4   Atom        0.076747     -0.137091      0.060344
+     5   Atom       -0.509973     -0.476969      0.986942
+     6   Atom        0.090116     -0.183312      0.093197
+     7   Atom        0.090104     -0.183303      0.093199
+ --------------------------------------------------------
+                        XY            XZ            YZ
+ --------------------------------------------------------
+     1   Atom        0.000021      0.020572      0.000024
+     2   Atom        0.131219     -0.075204      0.164651
+     3   Atom       -0.000073      0.130487      0.000220
+     4   Atom       -0.131163     -0.075393     -0.164873
+     5   Atom        0.000004     -0.372373     -0.000037
+     6   Atom       -0.162116     -0.117350     -0.218230
+     7   Atom        0.162131     -0.117356      0.218222
+ --------------------------------------------------------
+
+
+ ---------------------------------------------------------------------------------
+              Nuclear Quadrupole Coupling Constant in Principal Axis System
+ ---------------------------------------------------------------------------------
+
+       Atom             a.u.   MegaHertz   Gauss  10(-4) cm-1        Axes
+
+              Baa    -0.5975     2.870     1.024     0.957  0.9735  0.0000  0.2288
+     5 N(14)  Bbb    -0.4770     2.291     0.817     0.764 -0.0000  1.0000  0.0000
+              Bcc     1.0745    -5.160    -1.841    -1.721 -0.2288 -0.0000  0.9735
+ 
+
+ ---------------------------------------------------------------------------------
+
+ No NMR shielding tensors so no spin-rotation constants.
+ Leave Link  601 at Mon Oct 28 10:43:34 2024, MaxMem=    67108864 cpu:               1.8 elap:               0.2
+ (Enter /usr/local/gaussian/g16/l602.exe)
+ FitSet:  NAtFit=     7 NAtPot=     7 NAtFrz=     0 MDM=    11 TotChg=   0.00000
+ Merz-Kollman atomic radii used.
+ Atom Element Radius
+    1     6    1.50
+    2     1    1.20
+    3     1    1.20
+    4     1    1.20
+    5     7    1.50
+    6     1    1.20
+    7     1    1.20
+ Generate VDW surfaces: Layer= 4 Dens= 1 Start= 1.400 Inc= 0.200
+
+ **********************************************************************
+
+            Electrostatic Properties Using The SCF Density.
+
+ **********************************************************************
+
+       Atomic Center    1 is at  -0.706023 -0.000005  0.017612
+       Atomic Center    2 is at  -1.116002  0.882060 -0.486616
+       Atomic Center    3 is at  -1.085764 -0.000605  1.054808
+       Atomic Center    4 is at  -1.116161 -0.881380 -0.487703
+       Atomic Center    5 is at   0.752578 -0.000006 -0.126322
+       Atomic Center    6 is at   1.142993  0.812153  0.349051
+       Atomic Center    7 is at   1.143030 -0.812151  0.349044
+      ESP Fit Center    8 is at  -0.964845  1.800137  1.067612
+      ESP Fit Center    9 is at  -0.964845 -1.800147  1.067612
+      ESP Fit Center   10 is at  -2.745001  0.502558  0.017612
+      ESP Fit Center   11 is at  -2.745001 -0.502568  0.017612
+      ESP Fit Center   12 is at  -1.756023 -0.000005 -1.801041
+      ESP Fit Center   13 is at  -0.706023 -0.000005 -2.082388
+      ESP Fit Center   14 is at  -0.838552  2.455561  0.032532
+      ESP Fit Center   15 is at  -1.914890  2.265773  0.032532
+      ESP Fit Center   16 is at  -2.617420  1.428531  0.032532
+      ESP Fit Center   17 is at   0.107964  1.909090 -1.005765
+      ESP Fit Center   18 is at  -0.838552  2.455561 -1.005765
+      ESP Fit Center   19 is at  -1.914890  2.265773 -1.005765
+      ESP Fit Center   20 is at  -2.617420  1.428531 -1.005765
+      ESP Fit Center   21 is at  -2.617420  0.335589 -1.005765
+      ESP Fit Center   22 is at  -0.128523  0.882060 -1.845765
+      ESP Fit Center   23 is at  -0.810854  1.821208 -1.845765
+      ESP Fit Center   24 is at  -1.914890  1.462485 -1.845765
+      ESP Fit Center   25 is at  -1.914890  0.301634 -1.845765
+      ESP Fit Center   26 is at  -1.116002  0.882060 -2.166616
+      ESP Fit Center   27 is at  -1.085764 -0.000605  2.734808
+      ESP Fit Center   28 is at  -0.098285 -0.000605  2.413956
+      ESP Fit Center   29 is at  -0.780616  0.938543  2.413956
+      ESP Fit Center   30 is at  -1.884652  0.579820  2.413956
+      ESP Fit Center   31 is at  -1.884652 -0.581031  2.413956
+      ESP Fit Center   32 is at  -0.780616 -0.939754  2.413956
+      ESP Fit Center   33 is at  -0.808314  1.572896  1.573956
+      ESP Fit Center   34 is at  -1.884652  1.383108  1.573956
+      ESP Fit Center   35 is at  -2.587182  0.545866  1.573956
+      ESP Fit Center   36 is at  -2.587182 -0.547076  1.573956
+      ESP Fit Center   37 is at  -1.884652 -1.384319  1.573956
+      ESP Fit Center   38 is at  -0.808314 -1.574106  1.573956
+      ESP Fit Center   39 is at  -2.617579 -1.427851  0.031445
+      ESP Fit Center   40 is at  -1.915049 -2.265094  0.031445
+      ESP Fit Center   41 is at  -0.838711 -2.454881  0.031445
+      ESP Fit Center   42 is at  -2.617579 -0.334909 -1.006852
+      ESP Fit Center   43 is at  -2.617579 -1.427851 -1.006852
+      ESP Fit Center   44 is at  -1.915049 -2.265094 -1.006852
+      ESP Fit Center   45 is at  -0.838711 -2.454881 -1.006852
+      ESP Fit Center   46 is at   0.107805 -1.908410 -1.006852
+      ESP Fit Center   47 is at  -0.128682 -0.881380 -1.846852
+      ESP Fit Center   48 is at  -1.915049 -0.300955 -1.846852
+      ESP Fit Center   49 is at  -1.915049 -1.461806 -1.846852
+      ESP Fit Center   50 is at  -0.811013 -1.820529 -1.846852
+      ESP Fit Center   51 is at  -1.116161 -0.881380 -2.167703
+      ESP Fit Center   52 is at   0.752578 -0.000006  1.973678
+      ESP Fit Center   53 is at   1.802578 -0.000006  1.692331
+      ESP Fit Center   54 is at   2.571231 -0.000006  0.923678
+      ESP Fit Center   55 is at   2.852578 -0.000006 -0.126322
+      ESP Fit Center   56 is at   2.571231 -0.000006 -1.176322
+      ESP Fit Center   57 is at   2.282526  0.983232 -1.176322
+      ESP Fit Center   58 is at   1.508074  1.654299 -1.176322
+      ESP Fit Center   59 is at   0.493756  1.800136 -1.176322
+      ESP Fit Center   60 is at   0.493756 -1.800148 -1.176322
+      ESP Fit Center   61 is at   1.508074 -1.654312 -1.176322
+      ESP Fit Center   62 is at   2.282526 -0.983245 -1.176322
+      ESP Fit Center   63 is at   1.802578 -0.000006 -1.944975
+      ESP Fit Center   64 is at   1.277578  0.909320 -1.944975
+      ESP Fit Center   65 is at   0.227578  0.909320 -1.944975
+      ESP Fit Center   66 is at   0.227578 -0.909333 -1.944975
+      ESP Fit Center   67 is at   1.277578 -0.909333 -1.944975
+      ESP Fit Center   68 is at   0.752578 -0.000006 -2.226322
+      ESP Fit Center   69 is at   1.142993  0.812153  2.029051
+      ESP Fit Center   70 is at   2.130472  0.812153  1.708199
+      ESP Fit Center   71 is at   1.448141  1.751301  1.708199
+      ESP Fit Center   72 is at   0.344105  1.392578  1.708199
+      ESP Fit Center   73 is at   2.740768  0.812153  0.868199
+      ESP Fit Center   74 is at   2.366959  1.839183  0.868199
+      ESP Fit Center   75 is at   1.420443  2.385654  0.868199
+      ESP Fit Center   76 is at   0.344105  2.195866  0.868199
+      ESP Fit Center   77 is at   2.740768  0.812153 -0.170098
+      ESP Fit Center   78 is at   2.366959  1.839183 -0.170098
+      ESP Fit Center   79 is at   1.420443  2.385654 -0.170098
+      ESP Fit Center   80 is at   0.344105  2.195866 -0.170098
+      ESP Fit Center   81 is at   1.143030 -0.812151  2.029044
+      ESP Fit Center   82 is at   2.130509 -0.812151  1.708192
+      ESP Fit Center   83 is at   0.344142 -1.392577  1.708192
+      ESP Fit Center   84 is at   1.448178 -1.751300  1.708192
+      ESP Fit Center   85 is at   2.740805 -0.812151  0.868192
+      ESP Fit Center   86 is at   0.344142 -2.195865  0.868192
+      ESP Fit Center   87 is at   1.420480 -2.385652  0.868192
+      ESP Fit Center   88 is at   2.366996 -1.839181  0.868192
+      ESP Fit Center   89 is at   2.740805 -0.812151 -0.170105
+      ESP Fit Center   90 is at   0.344142 -2.195865 -0.170105
+      ESP Fit Center   91 is at   1.420480 -2.385652 -0.170105
+      ESP Fit Center   92 is at   2.366996 -1.839181 -0.170105
+      ESP Fit Center   93 is at  -0.185363  2.281157  0.551662
+      ESP Fit Center   94 is at  -2.814134  1.015208  0.551662
+      ESP Fit Center   95 is at  -3.045850 -0.000005  0.551662
+      ESP Fit Center   96 is at  -2.814134 -1.015218  0.551662
+      ESP Fit Center   97 is at  -0.185363 -2.281168  0.551662
+      ESP Fit Center   98 is at  -3.045850 -0.000005 -0.516438
+      ESP Fit Center   99 is at  -1.747344 -0.000005 -2.144713
+      ESP Fit Center  100 is at  -0.706023 -0.000005 -2.382388
+      ESP Fit Center  101 is at  -0.602178  2.463447  0.473384
+      ESP Fit Center  102 is at  -1.629826  2.463447  0.473384
+      ESP Fit Center  103 is at  -2.461210  1.859411  0.473384
+      ESP Fit Center  104 is at  -0.156002  2.544828 -0.486616
+      ESP Fit Center  105 is at  -1.116002  2.802060 -0.486616
+      ESP Fit Center  106 is at  -2.076002  2.544828 -0.486616
+      ESP Fit Center  107 is at  -2.778771  1.842060 -0.486616
+      ESP Fit Center  108 is at  -3.036002  0.882060 -0.486616
+      ESP Fit Center  109 is at  -0.602178  2.463447 -1.446616
+      ESP Fit Center  110 is at  -1.629826  2.463447 -1.446616
+      ESP Fit Center  111 is at  -2.461210  1.859411 -1.446616
+      ESP Fit Center  112 is at  -2.778771  0.882060 -1.446616
+      ESP Fit Center  113 is at  -0.636002  1.713444 -2.149385
+      ESP Fit Center  114 is at  -1.596002  1.713444 -2.149385
+      ESP Fit Center  115 is at  -2.076002  0.882060 -2.149385
+      ESP Fit Center  116 is at  -1.116002  0.882060 -2.406616
+      ESP Fit Center  117 is at  -1.085764 -0.000605  2.974808
+      ESP Fit Center  118 is at  -0.125764 -0.000605  2.717577
+      ESP Fit Center  119 is at  -0.605764  0.830779  2.717577
+      ESP Fit Center  120 is at  -1.565764  0.830779  2.717577
+      ESP Fit Center  121 is at  -2.045764 -0.000605  2.717577
+      ESP Fit Center  122 is at  -1.565764 -0.831990  2.717577
+      ESP Fit Center  123 is at  -0.605764 -0.831990  2.717577
+      ESP Fit Center  124 is at  -0.571940  1.580782  2.014808
+      ESP Fit Center  125 is at  -1.599588  1.580782  2.014808
+      ESP Fit Center  126 is at  -2.430972  0.976746  2.014808
+      ESP Fit Center  127 is at  -2.748533 -0.000605  2.014808
+      ESP Fit Center  128 is at  -2.430972 -0.977956  2.014808
+      ESP Fit Center  129 is at  -1.599588 -1.581992  2.014808
+      ESP Fit Center  130 is at  -0.571940 -1.581992  2.014808
+      ESP Fit Center  131 is at  -2.748533  0.959395  1.054808
+      ESP Fit Center  132 is at  -3.005764 -0.000605  1.054808
+      ESP Fit Center  133 is at  -2.748533 -0.960605  1.054808
+      ESP Fit Center  134 is at  -2.461369 -1.858731  0.472297
+      ESP Fit Center  135 is at  -1.629985 -2.462767  0.472297
+      ESP Fit Center  136 is at  -0.602337 -2.462767  0.472297
+      ESP Fit Center  137 is at  -3.036161 -0.881380 -0.487703
+      ESP Fit Center  138 is at  -2.778930 -1.841380 -0.487703
+      ESP Fit Center  139 is at  -2.076161 -2.544149 -0.487703
+      ESP Fit Center  140 is at  -1.116161 -2.801380 -0.487703
+      ESP Fit Center  141 is at  -0.156161 -2.544149 -0.487703
+      ESP Fit Center  142 is at  -2.778930 -0.881380 -1.447703
+      ESP Fit Center  143 is at  -2.461369 -1.858731 -1.447703
+      ESP Fit Center  144 is at  -1.629985 -2.462767 -1.447703
+      ESP Fit Center  145 is at  -0.602337 -2.462767 -1.447703
+      ESP Fit Center  146 is at  -2.076161 -0.881380 -2.150472
+      ESP Fit Center  147 is at  -1.596161 -1.712765 -2.150472
+      ESP Fit Center  148 is at  -0.636161 -1.712765 -2.150472
+      ESP Fit Center  149 is at  -1.116161 -0.881380 -2.407703
+      ESP Fit Center  150 is at   0.752578 -0.000006  2.273678
+      ESP Fit Center  151 is at   1.793899 -0.000006  2.036003
+      ESP Fit Center  152 is at   2.628973 -0.000006  1.370053
+      ESP Fit Center  153 is at   3.092405 -0.000006  0.407728
+      ESP Fit Center  154 is at   3.092405 -0.000006 -0.660372
+      ESP Fit Center  155 is at   2.860689  1.015207 -0.660372
+      ESP Fit Center  156 is at   0.231917  2.281156 -0.660372
+      ESP Fit Center  157 is at   0.231917 -2.281169 -0.660372
+      ESP Fit Center  158 is at   2.860689 -1.015219 -0.660372
+      ESP Fit Center  159 is at   2.628973 -0.000006 -1.622698
+      ESP Fit Center  160 is at   2.331102  1.014450 -1.622698
+      ESP Fit Center  161 is at   1.532061  1.706823 -1.622698
+      ESP Fit Center  162 is at   0.485539  1.857290 -1.622698
+      ESP Fit Center  163 is at   0.485539 -1.857303 -1.622698
+      ESP Fit Center  164 is at   1.532061 -1.706836 -1.622698
+      ESP Fit Center  165 is at   2.331102 -1.014462 -1.622698
+      ESP Fit Center  166 is at   1.793899 -0.000006 -2.288647
+      ESP Fit Center  167 is at   1.273238  0.901804 -2.288647
+      ESP Fit Center  168 is at   0.231917  0.901804 -2.288647
+      ESP Fit Center  169 is at   0.231917 -0.901817 -2.288647
+      ESP Fit Center  170 is at   1.273238 -0.901817 -2.288647
+      ESP Fit Center  171 is at   0.752578 -0.000006 -2.526322
+      ESP Fit Center  172 is at   1.142993  0.812153  2.269051
+      ESP Fit Center  173 is at   2.102993  0.812153  2.011820
+      ESP Fit Center  174 is at   1.622993  1.643537  2.011820
+      ESP Fit Center  175 is at   0.662993  1.643537  2.011820
+      ESP Fit Center  176 is at   2.805762  0.812153  1.309051
+      ESP Fit Center  177 is at   2.488201  1.789504  1.309051
+      ESP Fit Center  178 is at   1.656817  2.393540  1.309051
+      ESP Fit Center  179 is at   0.629169  2.393540  1.309051
+      ESP Fit Center  180 is at   3.062993  0.812153  0.349051
+      ESP Fit Center  181 is at   2.805762  1.772153  0.349051
+      ESP Fit Center  182 is at   2.102993  2.474922  0.349051
+      ESP Fit Center  183 is at   1.142993  2.732153  0.349051
+      ESP Fit Center  184 is at   0.182993  2.474922  0.349051
+      ESP Fit Center  185 is at   2.488201  1.789504 -0.610949
+      ESP Fit Center  186 is at   1.656817  2.393540 -0.610949
+      ESP Fit Center  187 is at   0.629169  2.393540 -0.610949
+      ESP Fit Center  188 is at   1.143030 -0.812151  2.269044
+      ESP Fit Center  189 is at   2.103030 -0.812151  2.011813
+      ESP Fit Center  190 is at   0.663030 -1.643536  2.011813
+      ESP Fit Center  191 is at   1.623030 -1.643536  2.011813
+      ESP Fit Center  192 is at   2.805799 -0.812151  1.309044
+      ESP Fit Center  193 is at   0.629206 -2.393538  1.309044
+      ESP Fit Center  194 is at   1.656854 -2.393538  1.309044
+      ESP Fit Center  195 is at   2.488238 -1.789502  1.309044
+      ESP Fit Center  196 is at   3.063030 -0.812151  0.349044
+      ESP Fit Center  197 is at   0.183030 -2.474920  0.349044
+      ESP Fit Center  198 is at   1.143030 -2.732151  0.349044
+      ESP Fit Center  199 is at   2.103030 -2.474920  0.349044
+      ESP Fit Center  200 is at   2.805799 -1.772151  0.349044
+      ESP Fit Center  201 is at   0.629206 -2.393538 -0.610956
+      ESP Fit Center  202 is at   1.656854 -2.393538 -0.610956
+      ESP Fit Center  203 is at   2.488238 -1.789502 -0.610956
+      ESP Fit Center  204 is at  -0.150950  2.431928  1.050857
+      ESP Fit Center  205 is at  -1.261096  2.431928  1.050857
+      ESP Fit Center  206 is at  -2.261303  1.950254  1.050857
+      ESP Fit Center  207 is at  -2.261303 -1.950264  1.050857
+      ESP Fit Center  208 is at  -1.261096 -2.431938  1.050857
+      ESP Fit Center  209 is at  -0.150950 -2.431938  1.050857
+      ESP Fit Center  210 is at  -3.406023 -0.000005  0.017612
+      ESP Fit Center  211 is at  -3.200498 -0.000005 -1.015633
+      ESP Fit Center  212 is at  -1.739268 -0.000005 -2.476863
+      ESP Fit Center  213 is at  -0.706023 -0.000005 -2.682388
+      ESP Fit Center  214 is at  -1.382218  2.733634  0.593384
+      ESP Fit Center  215 is at  -2.340994  2.295776  0.593384
+      ESP Fit Center  216 is at   0.111018  2.659705 -0.486616
+      ESP Fit Center  217 is at  -0.855643  3.026311 -0.486616
+      ESP Fit Center  218 is at  -1.881949  2.901695 -0.486616
+      ESP Fit Center  219 is at  -2.732785  2.314405 -0.486616
+      ESP Fit Center  220 is at  -3.213237  1.398982 -0.486616
+      ESP Fit Center  221 is at  -0.338921  2.583631 -1.566616
+      ESP Fit Center  222 is at  -1.382218  2.733634 -1.566616
+      ESP Fit Center  223 is at  -2.340994  2.295776 -1.566616
+      ESP Fit Center  224 is at  -2.910844  1.409073 -1.566616
+      ESP Fit Center  225 is at  -2.910844  0.355047 -1.566616
+      ESP Fit Center  226 is at  -0.576002  1.817367 -2.357231
+      ESP Fit Center  227 is at  -1.656002  1.817367 -2.357231
+      ESP Fit Center  228 is at  -2.196002  0.882060 -2.357231
+      ESP Fit Center  229 is at  -1.116002  0.882060 -2.646616
+      ESP Fit Center  230 is at  -1.085764 -0.000605  3.214808
+      ESP Fit Center  231 is at  -0.005764 -0.000605  2.925423
+      ESP Fit Center  232 is at  -0.545764  0.934702  2.925423
+      ESP Fit Center  233 is at  -1.625764  0.934702  2.925423
+      ESP Fit Center  234 is at  -2.165764 -0.000605  2.925423
+      ESP Fit Center  235 is at  -1.625764 -0.935913  2.925423
+      ESP Fit Center  236 is at  -0.545764 -0.935913  2.925423
+      ESP Fit Center  237 is at  -0.308683  1.700966  2.134808
+      ESP Fit Center  238 is at  -1.351980  1.850969  2.134808
+      ESP Fit Center  239 is at  -2.310756  1.413111  2.134808
+      ESP Fit Center  240 is at  -2.880606  0.526408  2.134808
+      ESP Fit Center  241 is at  -2.880606 -0.527618  2.134808
+      ESP Fit Center  242 is at  -2.310756 -1.414322  2.134808
+      ESP Fit Center  243 is at  -1.351980 -1.852180  2.134808
+      ESP Fit Center  244 is at  -0.308683 -1.702176  2.134808
+      ESP Fit Center  245 is at  -3.182999  0.516317  1.054808
+      ESP Fit Center  246 is at  -3.182999 -0.517527  1.054808
+      ESP Fit Center  247 is at  -2.341153 -2.295097  0.592297
+      ESP Fit Center  248 is at  -1.382377 -2.732955  0.592297
+      ESP Fit Center  249 is at  -3.213396 -1.398302 -0.487703
+      ESP Fit Center  250 is at  -2.732944 -2.313725 -0.487703
+      ESP Fit Center  251 is at  -1.882108 -2.901015 -0.487703
+      ESP Fit Center  252 is at  -0.855802 -3.025631 -0.487703
+      ESP Fit Center  253 is at   0.110859 -2.659025 -0.487703
+      ESP Fit Center  254 is at  -2.911003 -0.354367 -1.567703
+      ESP Fit Center  255 is at  -2.911003 -1.408393 -1.567703
+      ESP Fit Center  256 is at  -2.341153 -2.295097 -1.567703
+      ESP Fit Center  257 is at  -1.382377 -2.732955 -1.567703
+      ESP Fit Center  258 is at  -0.339080 -2.582951 -1.567703
+      ESP Fit Center  259 is at  -2.196161 -0.881380 -2.358318
+      ESP Fit Center  260 is at  -1.656161 -1.816688 -2.358318
+      ESP Fit Center  261 is at  -0.576161 -1.816688 -2.358318
+      ESP Fit Center  262 is at  -1.116161 -0.881380 -2.647703
+      ESP Fit Center  263 is at   0.752578 -0.000006  2.573678
+      ESP Fit Center  264 is at   1.785823 -0.000006  2.368153
+      ESP Fit Center  265 is at   2.661766 -0.000006  1.782866
+      ESP Fit Center  266 is at   3.247053 -0.000006  0.906923
+      ESP Fit Center  267 is at   3.452578 -0.000006 -0.126322
+      ESP Fit Center  268 is at   3.247053  1.033239 -0.126322
+      ESP Fit Center  269 is at   3.247053 -1.033252 -0.126322
+      ESP Fit Center  270 is at   3.247053 -0.000006 -1.159567
+      ESP Fit Center  271 is at   3.000022  1.082306 -1.159567
+      ESP Fit Center  272 is at   2.307857  1.950253 -1.159567
+      ESP Fit Center  273 is at   1.307651  2.431927 -1.159567
+      ESP Fit Center  274 is at   1.307651 -2.431939 -1.159567
+      ESP Fit Center  275 is at   2.307857 -1.950265 -1.159567
+      ESP Fit Center  276 is at   3.000022 -1.082318 -1.159567
+      ESP Fit Center  277 is at   2.661766 -0.000006 -2.035510
+      ESP Fit Center  278 is at   2.358689  1.032179 -2.035510
+      ESP Fit Center  279 is at   1.545683  1.736652 -2.035510
+      ESP Fit Center  280 is at   0.480872  1.889749 -2.035510
+      ESP Fit Center  281 is at   0.480872 -1.889762 -2.035510
+      ESP Fit Center  282 is at   1.545683 -1.736665 -2.035510
+      ESP Fit Center  283 is at   2.358689 -1.032191 -2.035510
+      ESP Fit Center  284 is at   1.785823 -0.000006 -2.620797
+      ESP Fit Center  285 is at   1.269200  0.894810 -2.620797
+      ESP Fit Center  286 is at   0.235955  0.894810 -2.620797
+      ESP Fit Center  287 is at   0.235955 -0.894823 -2.620797
+      ESP Fit Center  288 is at   1.269200 -0.894823 -2.620797
+      ESP Fit Center  289 is at   0.752578 -0.000006 -2.826322
+      ESP Fit Center  290 is at   1.142993  0.812153  2.509051
+      ESP Fit Center  291 is at   2.222993  0.812153  2.219666
+      ESP Fit Center  292 is at   1.682993  1.747460  2.219666
+      ESP Fit Center  293 is at   0.602993  1.747460  2.219666
+      ESP Fit Center  294 is at   3.013608  0.812153  1.429051
+      ESP Fit Center  295 is at   2.716654  1.823483  1.429051
+      ESP Fit Center  296 is at   1.920074  2.513724  1.429051
+      ESP Fit Center  297 is at   0.876777  2.663727  1.429051
+      ESP Fit Center  298 is at  -0.081999  2.225869  1.429051
+      ESP Fit Center  299 is at   3.302993  0.812153  0.349051
+      ESP Fit Center  300 is at   3.055578  1.815955  0.349051
+      ESP Fit Center  301 is at   2.370013  2.589798  0.349051
+      ESP Fit Center  302 is at   1.403352  2.956404  0.349051
+      ESP Fit Center  303 is at   0.377046  2.831788  0.349051
+      ESP Fit Center  304 is at   2.716654  1.823483 -0.730949
+      ESP Fit Center  305 is at   1.920074  2.513724 -0.730949
+      ESP Fit Center  306 is at   0.876777  2.663727 -0.730949
+      ESP Fit Center  307 is at   1.143030 -0.812151  2.509044
+      ESP Fit Center  308 is at   2.223030 -0.812151  2.219659
+      ESP Fit Center  309 is at   0.603030 -1.747459  2.219659
+      ESP Fit Center  310 is at   1.683030 -1.747459  2.219659
+      ESP Fit Center  311 is at   3.013645 -0.812151  1.429044
+      ESP Fit Center  312 is at  -0.081962 -2.225868  1.429044
+      ESP Fit Center  313 is at   0.876814 -2.663726  1.429044
+      ESP Fit Center  314 is at   1.920111 -2.513722  1.429044
+      ESP Fit Center  315 is at   2.716691 -1.823482  1.429044
+      ESP Fit Center  316 is at   3.303030 -0.812151  0.349044
+      ESP Fit Center  317 is at   0.377083 -2.831786  0.349044
+      ESP Fit Center  318 is at   1.403389 -2.956402  0.349044
+      ESP Fit Center  319 is at   2.370050 -2.589796  0.349044
+      ESP Fit Center  320 is at   3.055615 -1.815953  0.349044
+      ESP Fit Center  321 is at   0.876814 -2.663726 -0.730956
+      ESP Fit Center  322 is at   1.920111 -2.513722 -0.730956
+      ESP Fit Center  323 is at   2.716691 -1.823482 -0.730956
+      ESP Fit Center  324 is at   0.095048  1.754095  2.315745
+      ESP Fit Center  325 is at   0.095048 -1.754106  2.315745
+      ESP Fit Center  326 is at  -0.977596  2.583838  1.517612
+      ESP Fit Center  327 is at  -2.005061  2.249995  1.517612
+      ESP Fit Center  328 is at  -2.005061 -2.250005  1.517612
+      ESP Fit Center  329 is at  -0.977596 -2.583849  1.517612
+      ESP Fit Center  330 is at  -3.217925  1.555298  0.538556
+      ESP Fit Center  331 is at  -3.610142  0.542869  0.538556
+      ESP Fit Center  332 is at  -3.610142 -0.542879  0.538556
+      ESP Fit Center  333 is at  -3.217925 -1.555309  0.538556
+      ESP Fit Center  334 is at  -0.433423 -2.941825  0.538556
+      ESP Fit Center  335 is at  -3.610142  0.542869 -0.503333
+      ESP Fit Center  336 is at  -3.610142 -0.542879 -0.503333
+      ESP Fit Center  337 is at  -1.732084 -0.000005 -2.801466
+      ESP Fit Center  338 is at  -0.706023 -0.000005 -2.982388
+      ESP Fit Center  339 is at  -0.595342  3.163222  0.047434
+      ESP Fit Center  340 is at  -1.636663  3.163222  0.047434
+      ESP Fit Center  341 is at  -2.574860  2.711410  0.047434
+      ESP Fit Center  342 is at  -3.224113  1.897273  0.047434
+      ESP Fit Center  343 is at  -0.595342  3.163222 -1.020666
+      ESP Fit Center  344 is at  -1.636663  3.163222 -1.020666
+      ESP Fit Center  345 is at  -2.574860  2.711410 -1.020666
+      ESP Fit Center  346 is at  -3.224113  1.897273 -1.020666
+      ESP Fit Center  347 is at  -3.455829  0.882060 -1.020666
+      ESP Fit Center  348 is at  -0.336519  2.588889 -1.982992
+      ESP Fit Center  349 is at  -1.383041  2.739356 -1.982992
+      ESP Fit Center  350 is at  -2.344780  2.300145 -1.982992
+      ESP Fit Center  351 is at  -2.916391  1.410701 -1.982992
+      ESP Fit Center  352 is at  -2.916391  0.353418 -1.982992
+      ESP Fit Center  353 is at  -0.595342  1.783870 -2.648941
+      ESP Fit Center  354 is at  -1.636663  1.783870 -2.648941
+      ESP Fit Center  355 is at  -2.157323  0.882060 -2.648941
+      ESP Fit Center  356 is at  -1.116002  0.882060 -2.886616
+      ESP Fit Center  357 is at  -1.085764 -0.000605  3.454808
+      ESP Fit Center  358 is at  -0.044443 -0.000605  3.217133
+      ESP Fit Center  359 is at  -0.565104  0.901205  3.217133
+      ESP Fit Center  360 is at  -1.606425  0.901205  3.217133
+      ESP Fit Center  361 is at  -2.127085 -0.000605  3.217133
+      ESP Fit Center  362 is at  -1.606425 -0.902416  3.217133
+      ESP Fit Center  363 is at  -0.565104 -0.902416  3.217133
+      ESP Fit Center  364 is at  -0.306281  1.706224  2.551183
+      ESP Fit Center  365 is at  -1.352803  1.856691  2.551183
+      ESP Fit Center  366 is at  -2.314542  1.417480  2.551183
+      ESP Fit Center  367 is at  -2.886153  0.528036  2.551183
+      ESP Fit Center  368 is at  -2.886153 -0.529247  2.551183
+      ESP Fit Center  369 is at  -2.314542 -1.418690  2.551183
+      ESP Fit Center  370 is at  -1.352803 -1.857902  2.551183
+      ESP Fit Center  371 is at  -0.306281 -1.707435  2.551183
+      ESP Fit Center  372 is at  -2.544622  1.828745  1.588858
+      ESP Fit Center  373 is at  -3.193875  1.014608  1.588858
+      ESP Fit Center  374 is at  -3.425591 -0.000605  1.588858
+      ESP Fit Center  375 is at  -3.193875 -1.015818  1.588858
+      ESP Fit Center  376 is at  -2.544622 -1.829956  1.588858
+      ESP Fit Center  377 is at  -3.224272 -1.896593  0.046347
+      ESP Fit Center  378 is at  -2.575019 -2.710731  0.046347
+      ESP Fit Center  379 is at  -1.636822 -3.162543  0.046347
+      ESP Fit Center  380 is at  -0.595501 -3.162543  0.046347
+      ESP Fit Center  381 is at  -3.455988 -0.881380 -1.021753
+      ESP Fit Center  382 is at  -3.224272 -1.896593 -1.021753
+      ESP Fit Center  383 is at  -2.575019 -2.710731 -1.021753
+      ESP Fit Center  384 is at  -1.636822 -3.162543 -1.021753
+      ESP Fit Center  385 is at  -0.595501 -3.162543 -1.021753
+      ESP Fit Center  386 is at  -2.916550 -0.352739 -1.984079
+      ESP Fit Center  387 is at  -2.916550 -1.410022 -1.984079
+      ESP Fit Center  388 is at  -2.344939 -2.299465 -1.984079
+      ESP Fit Center  389 is at  -1.383200 -2.738677 -1.984079
+      ESP Fit Center  390 is at  -0.336678 -2.588210 -1.984079
+      ESP Fit Center  391 is at  -2.157482 -0.881380 -2.650028
+      ESP Fit Center  392 is at  -1.636822 -1.783191 -2.650028
+      ESP Fit Center  393 is at  -0.595501 -1.783191 -2.650028
+      ESP Fit Center  394 is at  -1.116161 -0.881380 -2.887703
+      ESP Fit Center  395 is at   0.752578 -0.000006  2.873678
+      ESP Fit Center  396 is at   1.778638 -0.000006  2.692756
+      ESP Fit Center  397 is at   2.680941 -0.000006  2.171811
+      ESP Fit Center  398 is at   3.350654 -0.000006  1.373678
+      ESP Fit Center  399 is at   3.707001 -0.000006  0.394622
+      ESP Fit Center  400 is at   3.707001 -0.000006 -0.647267
+      ESP Fit Center  401 is at   3.507495  1.067255 -0.647267
+      ESP Fit Center  402 is at   3.507495 -1.067267 -0.647267
+      ESP Fit Center  403 is at   3.350654 -0.000006 -1.626322
+      ESP Fit Center  404 is at   3.126038  1.056727 -1.626322
+      ESP Fit Center  405 is at   2.491030  1.930741 -1.626322
+      ESP Fit Center  406 is at   1.555427  2.470911 -1.626322
+      ESP Fit Center  407 is at   0.481005  2.583837 -1.626322
+      ESP Fit Center  408 is at   0.481005 -2.583850 -1.626322
+      ESP Fit Center  409 is at   1.555427 -2.470924 -1.626322
+      ESP Fit Center  410 is at   2.491030 -1.930753 -1.626322
+      ESP Fit Center  411 is at   3.126038 -1.056739 -1.626322
+      ESP Fit Center  412 is at   2.680941 -0.000006 -2.424455
+      ESP Fit Center  413 is at   2.374820  1.042545 -2.424455
+      ESP Fit Center  414 is at   1.553649  1.754094 -2.424455
+      ESP Fit Center  415 is at   0.478143  1.908729 -2.424455
+      ESP Fit Center  416 is at   0.478143 -1.908741 -2.424455
+      ESP Fit Center  417 is at   1.553649 -1.754107 -2.424455
+      ESP Fit Center  418 is at   2.374820 -1.042558 -2.424455
+      ESP Fit Center  419 is at   1.778638 -0.000006 -2.945400
+      ESP Fit Center  420 is at   1.265608  0.888588 -2.945400
+      ESP Fit Center  421 is at   0.239548  0.888588 -2.945400
+      ESP Fit Center  422 is at   0.239548 -0.888601 -2.945400
+      ESP Fit Center  423 is at   1.265608 -0.888601 -2.945400
+      ESP Fit Center  424 is at   0.752578 -0.000006 -3.126322
+      ESP Fit Center  425 is at   1.142993  0.812153  2.749051
+      ESP Fit Center  426 is at   2.184314  0.812153  2.511376
+      ESP Fit Center  427 is at   1.663653  1.713963  2.511376
+      ESP Fit Center  428 is at   0.622332  1.713963  2.511376
+      ESP Fit Center  429 is at   3.019388  0.812153  1.845426
+      ESP Fit Center  430 is at   2.721517  1.826609  1.845426
+      ESP Fit Center  431 is at   1.922476  2.518982  1.845426
+      ESP Fit Center  432 is at   0.875954  2.669449  1.845426
+      ESP Fit Center  433 is at   3.482820  0.812153  0.883101
+      ESP Fit Center  434 is at   3.251104  1.827366  0.883101
+      ESP Fit Center  435 is at   2.601851  2.641503  0.883101
+      ESP Fit Center  436 is at   1.663653  3.093315  0.883101
+      ESP Fit Center  437 is at   0.622332  3.093315  0.883101
+      ESP Fit Center  438 is at   3.251104  1.827366 -0.184999
+      ESP Fit Center  439 is at   2.601851  2.641503 -0.184999
+      ESP Fit Center  440 is at   1.663653  3.093315 -0.184999
+      ESP Fit Center  441 is at   0.622332  3.093315 -0.184999
+      ESP Fit Center  442 is at   1.143030 -0.812151  2.749044
+      ESP Fit Center  443 is at   2.184351 -0.812151  2.511369
+      ESP Fit Center  444 is at   0.622369 -1.713962  2.511369
+      ESP Fit Center  445 is at   1.663690 -1.713962  2.511369
+      ESP Fit Center  446 is at   3.019425 -0.812151  1.845419
+      ESP Fit Center  447 is at   0.875991 -2.669448  1.845419
+      ESP Fit Center  448 is at   1.922513 -2.518981  1.845419
+      ESP Fit Center  449 is at   2.721554 -1.826607  1.845419
+      ESP Fit Center  450 is at   3.482857 -0.812151  0.883094
+      ESP Fit Center  451 is at   0.622369 -3.093314  0.883094
+      ESP Fit Center  452 is at   1.663690 -3.093314  0.883094
+      ESP Fit Center  453 is at   2.601888 -2.641502  0.883094
+      ESP Fit Center  454 is at   3.251141 -1.827364  0.883094
+      ESP Fit Center  455 is at   0.622369 -3.093314 -0.185006
+      ESP Fit Center  456 is at   1.663690 -3.093314 -0.185006
+      ESP Fit Center  457 is at   2.601888 -2.641502 -0.185006
+      ESP Fit Center  458 is at   3.251141 -1.827364 -0.185006
+ Entering OneElI...
+ OneElI was handed    67099783 working-precision words.
+ Calculate electrostatic properties
+    NBasis =    40  MinDer = 0  MaxDer = 0
+    NGrid  =   458  NMatD  =   1
+ Requested accuracy = 0.1000D-05
+ ShPair: Thresh= 1.00D-06 NBox=     0 BxSize= 0.00D+00 RnKept= 5.56D+00
+         NSMCal=                  171 NSMKep=                 169
+ PrmmSu-InSpLW:  IPartL=    0 NPrtUS=   16 NPrtUL=    1 DoSpLW=F IThBeg=    0 IThEnd=   15 NThAct=   16.
+ PrSmSu:  IncTry=   512 NBBP=          77402 NTPThr=   100 NPartT=   16 Incr=          48 LDynOK=F GPUOK=F.
+ PrsmSu:  NPrtUS=  16 ThrOK=T IAlg=2 LenDen=           0 ISkipM=0 DoSpLW=F IThBeg=    0 IThEnd=   15.
+ Prism:   IPart=     0 DynPar=F LinDyn=F Incr=          48.
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ IPart= 15 NShTot=        1374 NBatch=           3 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=   15    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   16.
+ IPart= 12 NShTot=        1374 NBatch=           3 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=   12    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   15.
+ IPart=  7 NShTot=        3664 NBatch=           8 AvBLen=       458.0
+ IPart=  4 NShTot=        5496 NBatch=          12 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    7    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   14.
+ PrsmSu-ThDecC:  IPartSL=    4    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   13.
+ IPart=  5 NShTot=        4580 NBatch=          10 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    5    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   12.
+ IPart=  0 NShTot=       13740 NBatch=          33 AvBLen=       416.4
+ PrsmSu-ThDecC:  IPartSL=    0    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   11.
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ IPart= 14 NShTot=        1374 NBatch=           3 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=   14    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=   10.
+ IPart= 11 NShTot=        1374 NBatch=           3 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=   11    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    9.
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ IPart=  6 NShTot=        4122 NBatch=           9 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    6    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    8.
+ IPart= 10 NShTot=        1832 NBatch=           4 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=   10    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    7.
+ IPart=  8 NShTot=        3664 NBatch=           8 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    8    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    6.
+ IPart=  3 NShTot=        7786 NBatch=          17 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    3    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    5.
+ IPart= 13 NShTot=        1374 NBatch=           3 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=   13    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    4.
+ IPart=  2 NShTot=        9618 NBatch=          21 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    2    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    3.
+ IPart=  9 NShTot=        3206 NBatch=           7 AvBLen=       458.0
+ PrsmSu-ThDecC:  IPartSL=    9    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    2.
+ PRISM was handed     4180299 working-precision words and   169 shell-pairs
+ IPart=  1 NShTot=       12824 NBatch=          30 AvBLen=       427.5
+ PrsmSu-ThDecC:  IPartSL=    1    0 NPrtUSL=   16    1 IThBeg=    0 IThEnd=   15 CPU=   -1 GPU=   -1 NThAct=    1.
+ PrSmSu:  NxtVal=            769.
+     451 points will be used for fitting atomic charges
+ Fitting point charges to electrostatic potential
+ Charges from ESP fit, RMS=   0.00302 RRMS=   0.21250:
+ ESP charges:
+               1
+     1  C    0.383618
+     2  H   -0.018092
+     3  H   -0.079415
+     4  H   -0.017962
+     5  N   -0.992278
+     6  H    0.362026
+     7  H    0.362103
+ Sum of ESP charges =   0.00000
+ ESP charges with hydrogens summed into heavy atoms:
+               1
+     1  C    0.268148
+     5  N   -0.268148
+ Charge=   0.00000 Dipole=    -0.3048    -0.0007     1.5306 Tot=     1.5606
+ -----------------------------------------------------------------
+
+              Electrostatic Properties (Atomic Units)
+
+ -----------------------------------------------------------------
+    Center     Electric         -------- Electric Field --------
+               Potential          X             Y             Z
+ -----------------------------------------------------------------
+    1 Atom    -14.708279
+    2 Atom     -1.127841
+    3 Atom     -1.131767
+    4 Atom     -1.127857
+    5 Atom    -18.359061
+    6 Atom     -1.069206
+    7 Atom     -1.069206
+    8 Fit       0.006102
+    9 Fit       0.006096
+   10 Fit       0.004353
+   11 Fit       0.004352
+   12 Fit      -0.005761
+   13 Fit      -0.020705
+   14 Fit       0.006759
+   15 Fit       0.006075
+   16 Fit       0.004821
+   17 Fit      -0.006936
+   18 Fit       0.003236
+   19 Fit       0.005799
+   20 Fit       0.004557
+   21 Fit       0.001623
+   22 Fit      -0.030330
+   23 Fit      -0.004316
+   24 Fit       0.001110
+   25 Fit      -0.004325
+   26 Fit      -0.009396
+   27 Fit       0.009346
+   28 Fit       0.010342
+   29 Fit       0.008944
+   30 Fit       0.008047
+   31 Fit       0.008049
+   32 Fit       0.008948
+   33 Fit       0.007507
+   34 Fit       0.004908
+   35 Fit       0.005751
+   36 Fit       0.005752
+   37 Fit       0.004911
+   38 Fit       0.007509
+   39 Fit       0.004815
+   40 Fit       0.006063
+   41 Fit       0.006743
+   42 Fit       0.001621
+   43 Fit       0.004555
+   44 Fit       0.005792
+   45 Fit       0.003223
+   46 Fit      -0.006965
+   47 Fit      -0.030326
+   48 Fit      -0.004323
+   49 Fit       0.001112
+   50 Fit      -0.004319
+   51 Fit      -0.009391
+   52 Fit       0.013191
+   53 Fit       0.020548
+   54 Fit       0.015176
+   55 Fit      -0.008930
+   56 Fit      -0.039784
+   57 Fit      -0.035555
+   58 Fit      -0.026263
+   59 Fit      -0.017426
+   60 Fit      -0.017426
+   61 Fit      -0.026262
+   62 Fit      -0.035553
+   63 Fit      -0.060614
+   64 Fit      -0.053861
+   65 Fit      -0.040258
+   66 Fit      -0.040254
+   67 Fit      -0.053859
+   68 Fit      -0.058289
+   69 Fit       0.019261
+   70 Fit       0.021059
+   71 Fit       0.023423
+   72 Fit       0.018678
+   73 Fit       0.014600
+   74 Fit       0.019057
+   75 Fit       0.021050
+   76 Fit       0.019175
+   77 Fit      -0.005283
+   78 Fit       0.005052
+   79 Fit       0.009433
+   80 Fit       0.009576
+   81 Fit       0.019261
+   82 Fit       0.021059
+   83 Fit       0.018678
+   84 Fit       0.023423
+   85 Fit       0.014600
+   86 Fit       0.019172
+   87 Fit       0.021049
+   88 Fit       0.019057
+   89 Fit      -0.005282
+   90 Fit       0.009570
+   91 Fit       0.009432
+   92 Fit       0.005052
+   93 Fit       0.011336
+   94 Fit       0.003450
+   95 Fit       0.003546
+   96 Fit       0.003448
+   97 Fit       0.011327
+   98 Fit       0.002166
+   99 Fit      -0.007042
+  100 Fit      -0.019506
+  101 Fit       0.007434
+  102 Fit       0.004772
+  103 Fit       0.003858
+  104 Fit       0.003415
+  105 Fit       0.004197
+  106 Fit       0.004578
+  107 Fit       0.003982
+  108 Fit       0.002852
+  109 Fit      -0.001709
+  110 Fit       0.002245
+  111 Fit       0.002665
+  112 Fit       0.000986
+  113 Fit      -0.009161
+  114 Fit      -0.002065
+  115 Fit      -0.002817
+  116 Fit      -0.010328
+  117 Fit       0.007916
+  118 Fit       0.009390
+  119 Fit       0.008409
+  120 Fit       0.006984
+  121 Fit       0.006817
+  122 Fit       0.006986
+  123 Fit       0.008411
+  124 Fit       0.008546
+  125 Fit       0.005427
+  126 Fit       0.005170
+  127 Fit       0.005354
+  128 Fit       0.005172
+  129 Fit       0.005429
+  130 Fit       0.008548
+  131 Fit       0.003711
+  132 Fit       0.004000
+  133 Fit       0.003710
+  134 Fit       0.003851
+  135 Fit       0.004761
+  136 Fit       0.007423
+  137 Fit       0.002850
+  138 Fit       0.003978
+  139 Fit       0.004570
+  140 Fit       0.004186
+  141 Fit       0.003398
+  142 Fit       0.000986
+  143 Fit       0.002663
+  144 Fit       0.002240
+  145 Fit      -0.001718
+  146 Fit      -0.002814
+  147 Fit      -0.002064
+  148 Fit      -0.009162
+  149 Fit      -0.010323
+  150 Fit       0.012611
+  151 Fit       0.016929
+  152 Fit       0.015056
+  153 Fit       0.002589
+  154 Fit      -0.016747
+  155 Fit      -0.013598
+  156 Fit       0.000344
+  157 Fit       0.000338
+  158 Fit      -0.013597
+  159 Fit      -0.035545
+  160 Fit      -0.032878
+  161 Fit      -0.026657
+  162 Fit      -0.019602
+  163 Fit      -0.019601
+  164 Fit      -0.026656
+  165 Fit      -0.032877
+  166 Fit      -0.046106
+  167 Fit      -0.041736
+  168 Fit      -0.033137
+  169 Fit      -0.033134
+  170 Fit      -0.041735
+  171 Fit      -0.043576
+  172 Fit       0.016055
+  173 Fit       0.017288
+  174 Fit       0.018383
+  175 Fit       0.016817
+  176 Fit       0.014046
+  177 Fit       0.016121
+  178 Fit       0.017482
+  179 Fit       0.016692
+  180 Fit       0.004030
+  181 Fit       0.008246
+  182 Fit       0.011271
+  183 Fit       0.012281
+  184 Fit       0.011730
+  185 Fit      -0.005540
+  186 Fit      -0.000564
+  187 Fit       0.000628
+  188 Fit       0.016056
+  189 Fit       0.017288
+  190 Fit       0.016817
+  191 Fit       0.018383
+  192 Fit       0.014047
+  193 Fit       0.016690
+  194 Fit       0.017481
+  195 Fit       0.016122
+  196 Fit       0.004031
+  197 Fit       0.011724
+  198 Fit       0.012279
+  199 Fit       0.011271
+  200 Fit       0.008246
+  201 Fit       0.000624
+  202 Fit      -0.000565
+  203 Fit      -0.005540
+  204 Fit       0.010905
+  205 Fit       0.005084
+  206 Fit       0.003502
+  207 Fit       0.003497
+  208 Fit       0.005077
+  209 Fit       0.010900
+  210 Fit       0.002478
+  211 Fit       0.000970
+  212 Fit      -0.007380
+  213 Fit      -0.017502
+  214 Fit       0.004693
+  215 Fit       0.003678
+  216 Fit       0.002863
+  217 Fit       0.003150
+  218 Fit       0.003501
+  219 Fit       0.003328
+  220 Fit       0.002659
+  221 Fit      -0.003808
+  222 Fit       0.000507
+  223 Fit       0.001673
+  224 Fit       0.001110
+  225 Fit      -0.000330
+  226 Fit      -0.009630
+  227 Fit      -0.002872
+  228 Fit      -0.003209
+  229 Fit      -0.010441
+  230 Fit       0.007081
+  231 Fit       0.009011
+  232 Fit       0.007875
+  233 Fit       0.006189
+  234 Fit       0.005874
+  235 Fit       0.006190
+  236 Fit       0.007876
+  237 Fit       0.009530
+  238 Fit       0.005614
+  239 Fit       0.004590
+  240 Fit       0.004568
+  241 Fit       0.004568
+  242 Fit       0.004591
+  243 Fit       0.005615
+  244 Fit       0.009530
+  245 Fit       0.003430
+  246 Fit       0.003430
+  247 Fit       0.003672
+  248 Fit       0.004685
+  249 Fit       0.002656
+  250 Fit       0.003324
+  251 Fit       0.003493
+  252 Fit       0.003141
+  253 Fit       0.002848
+  254 Fit      -0.000331
+  255 Fit       0.001109
+  256 Fit       0.001670
+  257 Fit       0.000502
+  258 Fit      -0.003817
+  259 Fit      -0.003207
+  260 Fit      -0.002871
+  261 Fit      -0.009630
+  262 Fit      -0.010436
+  263 Fit       0.011670
+  264 Fit       0.014327
+  265 Fit       0.013614
+  266 Fit       0.006873
+  267 Fit      -0.005020
+  268 Fit      -0.002640
+  269 Fit      -0.002639
+  270 Fit      -0.018709
+  271 Fit      -0.016826
+  272 Fit      -0.012418
+  273 Fit      -0.008354
+  274 Fit      -0.008354
+  275 Fit      -0.012417
+  276 Fit      -0.016825
+  277 Fit      -0.030149
+  278 Fit      -0.028343
+  279 Fit      -0.023981
+  280 Fit      -0.018724
+  281 Fit      -0.018722
+  282 Fit      -0.023980
+  283 Fit      -0.028342
+  284 Fit      -0.035726
+  285 Fit      -0.032787
+  286 Fit      -0.027079
+  287 Fit      -0.027077
+  288 Fit      -0.032786
+  289 Fit      -0.033546
+  290 Fit       0.013819
+  291 Fit       0.014534
+  292 Fit       0.015095
+  293 Fit       0.013932
+  294 Fit       0.011398
+  295 Fit       0.012662
+  296 Fit       0.013839
+  297 Fit       0.013741
+  298 Fit       0.011954
+  299 Fit       0.002453
+  300 Fit       0.005558
+  301 Fit       0.008065
+  302 Fit       0.009244
+  303 Fit       0.009275
+  304 Fit      -0.006736
+  305 Fit      -0.002353
+  306 Fit      -0.000753
+  307 Fit       0.013819
+  308 Fit       0.014534
+  309 Fit       0.013932
+  310 Fit       0.015095
+  311 Fit       0.011398
+  312 Fit       0.011951
+  313 Fit       0.013740
+  314 Fit       0.013839
+  315 Fit       0.012662
+  316 Fit       0.002454
+  317 Fit       0.009271
+  318 Fit       0.009243
+  319 Fit       0.008064
+  320 Fit       0.005559
+  321 Fit      -0.000755
+  322 Fit      -0.002353
+  323 Fit      -0.006735
+  324 Fit       0.010837
+  325 Fit       0.010837
+  326 Fit       0.005944
+  327 Fit       0.003935
+  328 Fit       0.003933
+  329 Fit       0.005940
+  330 Fit       0.002868
+  331 Fit       0.002612
+  332 Fit       0.002611
+  333 Fit       0.002866
+  334 Fit       0.006421
+  335 Fit       0.001762
+  336 Fit       0.001762
+  337 Fit      -0.007377
+  338 Fit      -0.015469
+  339 Fit       0.004310
+  340 Fit       0.003488
+  341 Fit       0.003147
+  342 Fit       0.002765
+  343 Fit       0.000570
+  344 Fit       0.001826
+  345 Fit       0.002195
+  346 Fit       0.001924
+  347 Fit       0.001321
+  348 Fit      -0.005665
+  349 Fit      -0.001251
+  350 Fit       0.000104
+  351 Fit      -0.000143
+  352 Fit      -0.001273
+  353 Fit      -0.009902
+  354 Fit      -0.004055
+  355 Fit      -0.004035
+  356 Fit      -0.010182
+  357 Fit       0.006486
+  358 Fit       0.008236
+  359 Fit       0.007254
+  360 Fit       0.005777
+  361 Fit       0.005397
+  362 Fit       0.005778
+  363 Fit       0.007255
+  364 Fit       0.008494
+  365 Fit       0.005634
+  366 Fit       0.004603
+  367 Fit       0.004411
+  368 Fit       0.004411
+  369 Fit       0.004603
+  370 Fit       0.005634
+  371 Fit       0.008494
+  372 Fit       0.003593
+  373 Fit       0.003450
+  374 Fit       0.003461
+  375 Fit       0.003449
+  376 Fit       0.003592
+  377 Fit       0.002762
+  378 Fit       0.003142
+  379 Fit       0.003481
+  380 Fit       0.004302
+  381 Fit       0.001319
+  382 Fit       0.001921
+  383 Fit       0.002191
+  384 Fit       0.001820
+  385 Fit       0.000561
+  386 Fit      -0.001273
+  387 Fit      -0.000143
+  388 Fit       0.000103
+  389 Fit      -0.001254
+  390 Fit      -0.005671
+  391 Fit      -0.004034
+  392 Fit      -0.004055
+  393 Fit      -0.009901
+  394 Fit      -0.010178
+  395 Fit       0.010577
+  396 Fit       0.012264
+  397 Fit       0.011958
+  398 Fit       0.008105
+  399 Fit       0.000701
+  400 Fit      -0.008769
+  401 Fit      -0.007462
+  402 Fit      -0.007462
+  403 Fit      -0.018156
+  404 Fit      -0.017058
+  405 Fit      -0.014328
+  406 Fit      -0.011233
+  407 Fit      -0.008270
+  408 Fit      -0.008271
+  409 Fit      -0.011233
+  410 Fit      -0.014327
+  411 Fit      -0.017058
+  412 Fit      -0.025258
+  413 Fit      -0.023985
+  414 Fit      -0.020837
+  415 Fit      -0.016943
+  416 Fit      -0.016942
+  417 Fit      -0.020836
+  418 Fit      -0.023984
+  419 Fit      -0.028310
+  420 Fit      -0.026260
+  421 Fit      -0.022302
+  422 Fit      -0.022301
+  423 Fit      -0.026259
+  424 Fit      -0.026537
+  425 Fit       0.012112
+  426 Fit       0.012580
+  427 Fit       0.012699
+  428 Fit       0.011895
+  429 Fit       0.010759
+  430 Fit       0.011289
+  431 Fit       0.011976
+  432 Fit       0.011832
+  433 Fit       0.005637
+  434 Fit       0.007037
+  435 Fit       0.008546
+  436 Fit       0.009395
+  437 Fit       0.009449
+  438 Fit      -0.000419
+  439 Fit       0.002272
+  440 Fit       0.003812
+  441 Fit       0.004458
+  442 Fit       0.012112
+  443 Fit       0.012580
+  444 Fit       0.011895
+  445 Fit       0.012699
+  446 Fit       0.010759
+  447 Fit       0.011831
+  448 Fit       0.011975
+  449 Fit       0.011289
+  450 Fit       0.005637
+  451 Fit       0.009447
+  452 Fit       0.009394
+  453 Fit       0.008546
+  454 Fit       0.007037
+  455 Fit       0.004455
+  456 Fit       0.003811
+  457 Fit       0.002272
+  458 Fit      -0.000418
+ -----------------------------------------------------------------
+ Leave Link  602 at Mon Oct 28 10:43:34 2024, MaxMem=    67108864 cpu:               2.7 elap:               0.3
+ (Enter /usr/local/gaussian/g16/l9999.exe)
+
+ Test job not archived.
+ 1\1\GINC-FAITH\SP\RHF\6-31G(d)\C1H5N1\IONLAB\28-Oct-2024\0\\#P HF/6-31
+ G* SCF=Tight Pop=MK IOp(6/33=2)\\CH3NH2 CALC\\0,1\C,0,-0.706023,-0.000
+ 005,0.017612\H,0,-1.116002,0.88206,-0.486616\H,0,-1.085764,-0.000605,1
+ .054808\H,0,-1.116161,-0.88138,-0.487703\N,0,0.752578,-0.000006,-0.126
+ 322\H,0,1.142993,0.812153,0.349051\H,0,1.14303,-0.812151,0.349044\\Ver
+ sion=ES64L-G16RevB.01\State=1-A\HF=-95.2088411\RMSD=6.688e-09\Dipole=-
+ 0.1226244,0.0000364,0.6170799\Quadrupole=0.0532928,0.9815921,-1.034884
+ 8,-0.0001176,1.6579031,0.0000753\PG=C01 [X(C1H5N1)]\\@
+
+
+ LIFE IS SO UNCERTAIN - EAT DESSERT FIRST.
+ Job cpu time:       0 days  0 hours  0 minutes 22.1 seconds.
+ Elapsed time:       0 days  0 hours  0 minutes  2.3 seconds.
+ File lengths (MBytes):  RWF=      6 Int=      0 D2E=      0 Chk=      1 Scr=      1
+ Normal termination of Gaussian 16 at Mon Oct 28 10:43:34 2024.
