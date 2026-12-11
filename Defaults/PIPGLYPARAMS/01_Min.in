@@ -1,0 +1,11 @@
+PIPALA_MIN                                                                     
+ &cntrl    
+  imin = 1                                                                     
+  maxcyc = 30000,                                                              
+  ncyc = 1000,                                                                 
+  ntb = 0,                                                                     
+  igb = 0,                                                                    
+  cut = 999 
+                                                                    
+ /                                                                             
+      

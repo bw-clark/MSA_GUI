@@ -1,0 +1,27 @@
+Heat                                                                           
+ &cntrl                                                                        
+  imin=0,                                                              
+  irest=0,                                                                     
+  ntf=2,                                                                       
+  ntc=2,                                                                       
+  ntx=1,                                                                       
+  nstlim=50000,                                                                
+  dt=0.0001,                                                                    
+  tempi=10.0,                                                                  
+  temp0=1500.0,                                                                 
+  ntpr=100,                                                                    
+  ntwx=100,                                                                    
+  cut=999.0,                                                                   
+  ntb=0,                                                                       
+  ntt=2,                                                                       
+  nmropt=1,                                                                                                                                    
+  ig=-1,                                                                       
+ /                                                                             
+                                                                               
+&wt type='TEMP0', istep1=0, istep2=10000, value1=10.0, value2=200.0 /  
+&wt type='TEMP0', istep1=10001, istep2=20000, value1=200.0, value2=400.0 / 
+&wt type='TEMP0', istep1=20001, istep2=30000, value1=400.0, value2=600.0 /     
+&wt type='TEMP0', istep1=30001, istep2=40000, value1=800.0, value2=1000.0 /     
+&wt type='TEMP0', istep1=40001, istep2=45000, value1=1000.0, value2=1500.0 /
+&wt type='TEMP0', istep1=45001, istep2=50000, value1=1500.0, value2=1500.0 /      
+&wt type='END' /                                                                

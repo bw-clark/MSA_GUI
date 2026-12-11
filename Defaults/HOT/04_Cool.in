@@ -1,0 +1,40 @@
+Cool                                                                           
+ &cntrl                                                                        
+  imin=0,                                                                  
+  irest=0,                                                                     
+  ntf=2,                                                        
+  ntc=2,                                                                       
+  ntx=1,                                                                      
+  nstlim=90000,                                                           
+  dt=0.0001,                                                                   
+  tempi=1500.0,                                                              
+  temp0=0,                                                               
+  ntpr=100,                                                                  
+  ntwx=100,                                                                
+  cut=999.0,                                                                   
+  ntb=0,                                                                       
+  ntt=2,                                                                  
+  nmropt=1,                                                                                                                              
+  ig=-1, 
+ /                                                                             
+                                                                               
+&wt type='TEMP0', istep1=0, istep2=5000, value1=1500.0, value2=800 /   
+&wt type='TEMP0', istep1=5001, istep2=10000, value1=800.0, value2=600.0 /       
+&wt type='TEMP0', istep1=10001, istep2=15000, value1=600.0, value2=580.0 /    
+&wt type='TEMP0', istep1=15001, istep2=20000, value1=580.0, value2=540.0 /    
+&wt type='TEMP0', istep1=20001, istep2=25000, value1=540.0, value2=500.0 /    
+&wt type='TEMP0', istep1=25001, istep2=30000, value1=500.0, value2=460.0 /    
+&wt type='TEMP0', istep1=30001, istep2=35000, value1=460.0, value2=420.0 /    
+&wt type='TEMP0', istep1=35001, istep2=40000, value1=420.0, value2=380.0 /    
+&wt type='TEMP0', istep1=40001, istep2=45000, value1=380.0, value2=340.0 /    
+&wt type='TEMP0', istep1=45001, istep2=50000, value1=340.0, value2=300.0 /    
+&wt type='TEMP0', istep1=50001, istep2=55000, value1=300.0, value2=260.0 /
+&wt type='TEMP0', istep1=55001, istep2=60000, value1=260.0, value2=220.0 /    
+&wt type='TEMP0', istep1=60001, istep2=65000, value1=220.0, value2=180.0 /    
+&wt type='TEMP0', istep1=65001, istep2=70000, value1=180.0, value2=140.0 /    
+&wt type='TEMP0', istep1=70001, istep2=75000, value1=140.0, value2=100.0 /  
+&wt type='TEMP0', istep1=75001, istep2=80000, value1=100.0, value2=60.0 /    
+&wt type='TEMP0', istep1=80001, istep2=85000, value1=60.0, value2=40.0 /
+&wt type='TEMP0', istep1=85001, istep2=90000, value1=40.0, value2= 0.0 /               
+&wt type='END' /                                                               
+ 

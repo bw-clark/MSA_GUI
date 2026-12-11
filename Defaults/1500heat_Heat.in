@@ -1,0 +1,32 @@
+Heat                                                                           
+ &cntrl                                                                        
+  imin=0,                                                              
+  irest=0,                                                                     
+  ntf=2,                                                                       
+  ntc=2,                                                                       
+  ntx=1,                                                                       
+  nstlim=50000,                                                                
+  dt=0.0001,                                                                    
+  tempi=10.0,                                                                  
+  temp0=1500,
+  ntpr=100,                                                                    
+  ntwx=100,                                                                    
+  cut=999.0,                                                                   
+  ntb=0,                                                                       
+  ntt=3                                                                     
+  nmropt=1,                                                                                                                                    
+  ig=-1, 
+  gamma_ln=25,                                                                      
+ /                                                                             
+                                                                               
+&wt type='TEMP0', istep1=0, istep2=5000, value1=10, value2=474 / 
+&wt type='TEMP0', istep1=5001, istep2=10000, value1=474, value2=670 / 
+&wt type='TEMP0', istep1=10001, istep2=15000, value1=670, value2=821 / 
+&wt type='TEMP0', istep1=15001, istep2=20000, value1=821, value2=948 / 
+&wt type='TEMP0', istep1=20001, istep2=25000, value1=948, value2=1060 / 
+&wt type='TEMP0', istep1=25001, istep2=30000, value1=1060, value2=1161 / 
+&wt type='TEMP0', istep1=30001, istep2=35000, value1=1161, value2=1255 / 
+&wt type='TEMP0', istep1=350001, istep2=40000, value1=1255, value2=1341 / 
+&wt type='TEMP0', istep1=400001, istep2=45001, value1=1341, value2=1423 / 
+&wt type='TEMP0', istep1=450001, istep2=50000, value1=1423, value2=1500 / 
+&wt type='END' /                                                                

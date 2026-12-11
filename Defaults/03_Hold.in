@@ -1,0 +1,23 @@
+Hold                                                                       
+ &cntrl                                                                        
+  imin=0,                                                                      
+  irest=0,                                                                     
+  ntf=2,                                                                       
+  ntc=2,                                                                       
+  ntx=1,                                                                       
+  nstlim=60000,                                                                
+  dt=0.001,                                                                    
+  tempi=1500.0,                                                                  
+  temp0=1500.0,                                                                 
+  ntpr=100,                                                                    
+  ntwx=100,                                                                    
+  cut=999.0,                                                                   
+  ntt=3,
+  gamma_ln=0.01,     
+  ntb=0,                                                                       
+  nmropt=1,                                                                                                                            
+  ig=-1,                                                                       
+ /                                                                             
+                                                                               
+&wt type='TEMP0', istep1=0, istep2=60000, value1 = 1500 value2 = 1500 /
+&wt type='END' /                                                               
